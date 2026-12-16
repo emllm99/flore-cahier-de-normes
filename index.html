@@ -1,486 +1,634 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="fr-CA">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Flore — Cahier des normes graphiques</title>
-  <meta name="description" content="Cahier des normes graphiques de Flore, savonnerie artisanale de Vancouver.">
-  <link rel="icon" href="assets/svg/logo-sauge.svg">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat+Alternates:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <meta name="description" content="Cahier des normes graphiques de Flore, savonnerie artisanale de Vancouver : logo, couleurs, typographies, éléments graphiques, photographie et applications.">
+  <meta name="author" content="Émilie Lagacé-Miller">
+  <meta name="theme-color" content="#6C805F">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_CA">
+  <meta property="og:title" content="Flore — Cahier des normes graphiques">
+  <meta property="og:description" content="L’identité visuelle de Flore, savonnerie artisanale de Vancouver.">
+  <meta property="og:image" content="/img/couverture.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preload" href="/fonts/montserrat-alternates-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/montserrat-alternates-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="/img/couverture.jpg" fetchpriority="high">
+  <style>
+    @font-face { font-family: 'Montserrat Alternates'; font-style: normal; font-weight: 400; font-display: swap; src: url(/fonts/montserrat-alternates-latin-400-normal.woff2) format('woff2'); }
+    @font-face { font-family: 'Montserrat Alternates'; font-style: normal; font-weight: 500; font-display: swap; src: url(/fonts/montserrat-alternates-latin-500-normal.woff2) format('woff2'); }
+    @font-face { font-family: 'Montserrat Alternates'; font-style: normal; font-weight: 600; font-display: swap; src: url(/fonts/montserrat-alternates-latin-600-normal.woff2) format('woff2'); }
+    @font-face { font-family: 'Montserrat Alternates'; font-style: normal; font-weight: 700; font-display: swap; src: url(/fonts/montserrat-alternates-latin-700-normal.woff2) format('woff2'); }
+    @font-face { font-family: 'Montez'; font-style: normal; font-weight: 400; font-display: swap; src: url(/fonts/montez-latin-400-normal.woff2) format('woff2'); }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; scroll-behavior: smooth; }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+    body { margin: 0; background: #1e1e1e; font-family: 'Montserrat Alternates', sans-serif;
+           -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; text-rendering: geometricPrecision; }
+    /* 1 Figma px = 100cqw / 1920 : the page is the 1920 px Figma frame, scaled to the window */
+    .page { position: relative; width: 100%; max-width: 2560px; margin: 0 auto; container-type: inline-size; overflow: hidden; background: #fff; }
+    .s { position: relative; width: 100%; }
+    .s img { display: block; max-width: none; }
+    .t { margin: 0; font-weight: inherit; font-size: inherit; word-break: normal; overflow-wrap: normal; font-kerning: normal;
+         font-feature-settings: "kern" 1, "liga" 1; }
+    .skip { position: absolute; left: -9999px; top: 0; z-index: 10; padding: 12px 16px; background: #304B3A; color: #F6F0E4; font-weight: 600; }
+    .skip:focus { left: 12px; top: 12px; }
+  </style>
 </head>
 <body>
+  <a class="skip" href="#logo">Aller au contenu</a>
+  <main class="page">
+<section id="introduction" class="s" aria-label="Introduction" style="height:456.4583cqw">
+<div aria-hidden="true" style="position:absolute;left:0;top:257.3438cqw;width:100.0cqw;height:30.4167cqw;background:#d9d9d9"></div>
+<img src="img/couverture.jpg" alt="Savon artisanal et fleurs séchées" width="1920" height="1080" loading="eager" decoding="async" style="position:absolute;left:0;top:0;width:100.0cqw;height:56.25cqw;object-fit:cover">
+<img src="svg/2fd38a5df4.svg" alt="Logo Flore" width="988" height="473" loading="lazy" decoding="async" style="position:absolute;left:24.2708cqw;top:15.8333cqw;width:51.4583cqw;height:24.6354cqw">
+<h1 class="t" style="position:absolute;left:3.5937cqw;top:51.875cqw;width:40.7812cqw;height:3.0208cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:500;font-size:2.5cqw;color:#ffffff;line-height:normal">Cahier des normes graphiques</span></h1>
+<img src="img/guide.jpg" alt="" width="1920" height="1080" loading="eager" decoding="async" style="position:absolute;left:0;top:56.25cqw;width:100.0cqw;height:56.25cqw;object-fit:cover">
+<img src="img/ton.jpg" alt="" width="1920" height="1080" loading="lazy" decoding="async" style="position:absolute;left:0;top:168.75cqw;width:100.0cqw;height:56.25cqw;object-fit:cover">
+<img src="img/implications.jpg" alt="" width="1920" height="1080" loading="lazy" decoding="async" style="position:absolute;left:0;top:343.9583cqw;width:100.0cqw;height:56.25cqw;object-fit:cover">
+<h3 class="t" style="position:absolute;left:32.9167cqw;top:71.3542cqw;width:34.1146cqw;height:3.0208cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:500;font-size:2.5cqw;color:#fbfbfb;line-height:normal">Comment utiliser ce guide</span></h3>
+<div aria-hidden="true" style="position:absolute;left:21.1979cqw;top:79.2188cqw;width:57.5521cqw;height:20.2083cqw;background:rgba(217,217,217,0.2);-webkit-backdrop-filter:blur(10px) saturate(1.15);backdrop-filter:blur(10px) saturate(1.15);box-shadow:inset 0 0 0 1px rgba(255,255,255,.28)"></div>
+<h3 class="t" style="position:absolute;left:23.4896cqw;top:81.6667cqw;width:52.9688cqw;height:15.3125cqw;white-space:pre-wrap;text-align:center;display:flex;flex-direction:column;justify-content:center"><span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:400;font-size:1.875cqw;color:#ffffff;line-height:normal">Ce cahier de normes rassemble les règles d’utilisation de l’identité visuelle de Flore. Il s’adresse aux designers, imprimeurs, fournisseurs et collaborateurs qui travaillent avec la marque. Toute nouvelle application doit respecter ces règles afin de préserver la cohérence, la douceur et le caractère artisanal de Flore.</span></span></h3>
+<div aria-hidden="true" style="position:absolute;left:0.0521cqw;top:112.5cqw;width:53.5417cqw;height:56.25cqw;background:rgba(0,0,0,0.89)"></div>
+<img src="svg/6f6230ff45.svg" alt="Logo Flore" width="650" height="311" loading="lazy" decoding="async" style="position:absolute;left:9.1146cqw;top:133.5417cqw;width:33.8542cqw;height:16.1979cqw">
+<div aria-hidden="true" style="position:absolute;left:53.6979cqw;top:112.5cqw;width:46.3021cqw;height:56.25cqw;background:#d9d9d9"></div>
+<h3 class="t" style="position:absolute;left:58.4896cqw;top:128.1771cqw;width:19.7917cqw;height:2.2917cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:1.875cqw;color:#000000;line-height:normal">Qui sommes-nous ?</span></h3>
+<h3 class="t" style="position:absolute;left:58.5938cqw;top:137.3958cqw;width:19.7917cqw;height:2.2917cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:1.875cqw;color:#000000;line-height:normal">Mission</span></h3>
+<h3 class="t" style="position:absolute;left:58.4896cqw;top:145.4688cqw;width:19.7917cqw;height:2.2917cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:1.875cqw;color:#000000;line-height:normal">Valeurs</span></h3>
+<h3 class="t" style="position:absolute;left:58.5938cqw;top:152.2917cqw;width:19.7917cqw;height:2.2917cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:1.875cqw;color:#000000;line-height:normal">Personnalité
 
-<nav class="nav" aria-label="Sections">
-  <a class="nav__logo" href="#top"><img src="assets/svg/logo-sauge.svg" alt="Flore"></a>
-  <ul class="nav__links">
-    <li><a href="#marque">Marque</a></li>
-    <li><a href="#logo">Logo</a></li>
-    <li><a href="#zone">Zone de protection</a></li>
-    <li><a href="#couleurs">Couleurs</a></li>
-    <li><a href="#typographie">Typographie</a></li>
-    <li><a href="#elements">Éléments graphiques</a></li>
-    <li><a href="#photographie">Photographie</a></li>
-    <li><a href="#dos">Do’s &amp; dont’s</a></li>
-    <li><a href="#applications">Applications</a></li>
-    <li><a href="#mockups">Mockups</a></li>
-  </ul>
-</nav>
 
-<!-- ============ Couverture ============ -->
-<header class="hero" id="top">
-  <img src="assets/svg/logo-creme.svg" alt="Flore — savonnerie artisanale">
-  <p>Cahier des normes graphiques</p>
-</header>
 
-<section class="quote-band" style="background-image:url('assets/img/guide.jpg')">
-  <div>
-    <h3>Comment utiliser ce guide</h3>
-    <p class="glass">Ce cahier de normes rassemble les règles d’utilisation de l’identité visuelle de Flore. Il s’adresse aux designers, imprimeurs, fournisseurs et collaborateurs qui travaillent avec la marque. Toute nouvelle application doit respecter ces règles afin de préserver la cohérence, la douceur et le caractère artisanal de Flore.</p>
-  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+</span></h3>
+<p class="t" style="position:absolute;left:58.4896cqw;top:131.3542cqw;width:39.3229cqw;height:3.6979cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:400;font-size:1.0417cqw;color:#000000;line-height:normal">Flore est une savonnerie artisanale établie à Vancouver. Chaque savon 
+est fabriqué à la main, en petits lots, à partir d’ingrédients naturels 
+et de plantes séchées.</span></p>
+<p class="t" style="position:absolute;left:58.5938cqw;top:140.5729cqw;width:39.3229cqw;height:2.5521cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:400;font-size:1.0417cqw;color:#000000;line-height:normal">Offrir des soins simples, doux et 100 % naturels qui transforment un geste quotidien en un moment de bien-être.</span></p>
+<p class="t" style="position:absolute;left:58.4896cqw;top:148.6458cqw;width:39.3229cqw;height:1.3021cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:400;font-size:1.0417cqw;color:#000000;line-height:normal">Naturel · Doux · Bienveillant · Fait main · Local</span></p>
+<p class="t" style="position:absolute;left:58.4896cqw;top:155.4688cqw;width:39.3229cqw;height:2.5521cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:400;font-size:1.0417cqw;color:#000000;line-height:normal">Chaleureuse, authentique, apaisante, poétique, accessible.</span></p>
+<div aria-hidden="true" style="position:absolute;left:21.1979cqw;top:189.2708cqw;width:57.5521cqw;height:20.2083cqw;background:rgba(0,0,0,0.2);-webkit-backdrop-filter:blur(10px) saturate(1.15);backdrop-filter:blur(10px) saturate(1.15);box-shadow:inset 0 0 0 1px rgba(255,255,255,.28)"></div>
+<h3 class="t" style="position:absolute;left:23.4896cqw;top:191.7188cqw;width:52.9688cqw;height:15.3125cqw;white-space:pre-wrap;text-align:center;display:flex;flex-direction:column;justify-content:center"><span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:400;font-size:1.875cqw;color:#ffffff;line-height:normal">Flore parle comme une amie herboriste : avec douceur, simplicité et sincérité. Phrases courtes, vocabulaire sensoriel (parfum, texture, saison), vouvoiement constant.</span></span></h3>
+<img src="img/public-cible.jpg" alt="" width="1920" height="621" loading="lazy" decoding="async" style="position:absolute;left:0;top:225.0cqw;width:100.0cqw;height:32.3438cqw;object-fit:cover">
+<h2 class="t" style="position:absolute;left:3.8021cqw;top:264.6354cqw;width:42.0312cqw;height:12.0312cqw;white-space:pre-wrap;text-align:center;display:flex;flex-direction:column;justify-content:center"><span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:5.0cqw;color:#000000;line-height:normal">Public cible</span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:5.0cqw;color:#6c805f;line-height:normal">.</span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:5.0cqw;color:#000000;line-height:normal"> </span></span></h2>
+<p class="t" style="position:absolute;left:59.7396cqw;top:266.6667cqw;width:31.1458cqw;height:4.7396cqw;white-space:pre-wrap;text-align:left;display:flex;flex-direction:column;justify-content:center"><span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:1.25cqw;color:#000000;line-height:normal">Public cible </span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:1.25cqw;color:#6c805f;line-height:normal">primaire</span></span></p>
+<p class="t" style="position:absolute;left:59.7396cqw;top:276.6667cqw;width:31.1458cqw;height:4.7396cqw;white-space:pre-wrap;text-align:left;display:flex;flex-direction:column;justify-content:center"><span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:1.25cqw;color:#000000;line-height:normal">Public cible </span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:1.25cqw;color:#6c805f;line-height:normal">secondaire</span></span></p>
+<p class="t" style="position:absolute;left:59.7396cqw;top:270.6771cqw;width:30.8854cqw;height:3.75cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:400;font-size:0.7812cqw;color:#000000;line-height:normal">Femmes et hommes de 25 à 45 ans, urbains, sensibles à l’environnement 
+et au bien-être. Ils lisent les étiquettes, privilégient les ingrédients naturels 
+et préfèrent acheter local et fait main plutôt qu’industriel. Ils sont prêts 
+à payer un peu plus pour un produit authentique et bien emballé.</span></p>
+<p class="t" style="position:absolute;left:59.7396cqw;top:280.6771cqw;width:30.8854cqw;height:3.75cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:400;font-size:0.7812cqw;color:#000000;line-height:normal">Personnes à la recherche d’un cadeau (fêtes, remerciements, anniversaires), attirées par les coffrets et les éditions saisonnières.</span></p>
+<img src="img/persona.jpg" alt="" width="1003" height="1080" loading="lazy" decoding="async" style="position:absolute;left:0;top:287.7604cqw;width:52.2396cqw;height:56.25cqw;object-fit:cover">
+<div aria-hidden="true" style="position:absolute;left:51.9271cqw;top:287.0312cqw;width:48.0729cqw;height:56.9792cqw;background:#d9d9d9"></div>
+<h2 class="t" style="position:absolute;left:59.7396cqw;top:292.9688cqw;width:40.9896cqw;height:13.0729cqw;white-space:pre-wrap;text-align:left;display:flex;flex-direction:column;justify-content:center"><span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:5.0cqw;color:#000000;line-height:normal">Persona</span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:5.0cqw;color:#6c805f;line-height:normal">.</span></span></h2>
+<p class="t" style="position:absolute;left:60.7812cqw;top:306.5625cqw;width:30.3125cqw;height:32.1875cqw;white-space:pre-wrap;text-align:left;display:flex;flex-direction:column;justify-content:center"><span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:1.25cqw;color:#000000;line-height:normal">Prénom </span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:400;font-size:1.25cqw;color:#000000;line-height:normal">Camille
+</span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:1.25cqw;color:#000000;line-height:normal">
+Âge </span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:400;font-size:1.25cqw;color:#000000;line-height:normal">32 ans
+</span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:1.25cqw;color:#000000;line-height:normal">
+Occupation </span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:400;font-size:1.25cqw;color:#000000;line-height:normal">Communication
+
+</span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:1.25cqw;color:#000000;line-height:normal">Statut </span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:400;font-size:1.25cqw;color:#000000;line-height:normal">Célibataire
+
+</span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:1.25cqw;color:#000000;line-height:normal">Emplacement </span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:400;font-size:1.25cqw;color:#000000;line-height:normal">Vancouver, BC, CA
+
+</span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:1.25cqw;color:#000000;line-height:normal">À propos </span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:400;font-size:1.25cqw;color:#000000;line-height:normal">Elle</span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:1.25cqw;color:#000000;line-height:normal"> </span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:400;font-size:1.25cqw;color:#000000;line-height:normal">fait son marché le samedi 
+et entretient ses plantes. Elle a la peau 
+sensible et cherche des produits simples 
+dont elle comprend les ingrédients. 
+Elle aime offrir des cadeaux faits localement. Ce qui la convainc : un emballage beau, naturel et sans plastique, et une marque 
+qui raconte l’origine de ses produits.</span></span></p>
+<h3 class="t" style="position:absolute;left:22.9688cqw;top:359.5312cqw;width:54.0625cqw;height:3.0208cqw;white-space:pre-wrap;text-align:center"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:2.5cqw;color:#fbfbfb;line-height:normal">Ce que cela implique pour le design</span></h3>
+<div aria-hidden="true" style="position:absolute;left:19.4792cqw;top:368.9062cqw;width:57.5521cqw;height:13.8542cqw;background:rgba(217,217,217,0.06);-webkit-backdrop-filter:blur(10px) saturate(1.15);backdrop-filter:blur(10px) saturate(1.15);box-shadow:inset 0 0 0 1px rgba(255,255,255,.28)"></div>
+<h3 class="t" style="position:absolute;left:21.7708cqw;top:371.25cqw;width:52.9688cqw;height:9.1667cqw;white-space:pre-wrap;text-align:center;display:flex;flex-direction:column;justify-content:center"><span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:400;font-size:1.875cqw;color:#ffffff;line-height:normal">Couleurs douces et naturelles, papier kraft et sans plastique, dessin fait à la main, ton chaleureux. 
+Tout doit rassurer (naturel, transparent) 
+et donner envie d’offrir.</span></span></h3>
+<img src="img/concept.jpg" alt="" width="1015" height="1080" loading="lazy" decoding="async" style="position:absolute;left:47.1354cqw;top:400.2083cqw;width:52.8646cqw;height:56.25cqw;object-fit:cover">
+<div aria-hidden="true" style="position:absolute;left:0;top:400.2083cqw;width:47.1354cqw;height:56.25cqw;background:#d9d9d9"></div>
+<p class="t" style="position:absolute;left:6.25cqw;top:417.6042cqw;width:32.8646cqw;height:7.5cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:400;font-size:1.25cqw;color:#000000;line-height:normal">L’identité est née d’un croquis fait à la main au micron. La fleur stylisée rappelle la cueillette des plantes, et chaque couleur évoque un parfum de savon. Le système évolue au fil des saisons, comme la nature.</span></p>
+<h2 class="t" style="position:absolute;left:6.0938cqw;top:404.7917cqw;width:40.9896cqw;height:13.0729cqw;white-space:pre-wrap;text-align:left;display:flex;flex-direction:column;justify-content:center"><span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:5.0cqw;color:#000000;line-height:normal">Concept</span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:5.0cqw;color:#6c805f;line-height:normal">.</span></span></h2>
+<img src="img/croquis.jpg" alt="Croquis original de la fleur" width="295" height="430" loading="lazy" decoding="async" style="position:absolute;left:13.1771cqw;top:428.3333cqw;width:15.3224cqw;height:22.3943cqw;object-fit:cover">
 </section>
+<section id="logo" class="s" aria-label="Logo et variantes" style="height:361.6667cqw">
+<img src="img/logo.jpg" alt="" width="1920" height="1080" loading="lazy" decoding="async" style="position:absolute;left:0;top:0;width:100.0cqw;height:56.25cqw;object-fit:cover">
+<div aria-hidden="true" style="position:absolute;left:0;top:56.25cqw;width:100.0cqw;height:56.9792cqw;background:#d9d9d9"></div>
+<div aria-hidden="true" style="position:absolute;left:0;top:113.2292cqw;width:100.0cqw;height:56.9792cqw;background:#d9d9d9"></div>
+<div aria-hidden="true" style="position:absolute;left:0;top:170.1562cqw;width:100.0cqw;height:191.5104cqw;background:#d9d9d9"></div>
+<h2 class="t" style="position:absolute;left:27.6562cqw;top:21.6146cqw;width:44.7396cqw;height:13.0729cqw;white-space:pre-wrap;text-align:left;display:flex;flex-direction:column;justify-content:center"><span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:5.0cqw;color:#ffffff;line-height:normal">Logo &amp; variante</span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:5.0cqw;color:#6c805f;line-height:normal">.</span></span></h2>
+<h2 class="t" style="position:absolute;left:6.0938cqw;top:62.9687cqw;width:34.1146cqw;height:13.0729cqw;white-space:pre-wrap;text-align:left;display:flex;flex-direction:column;justify-content:center"><span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:5.0cqw;color:#000000;line-height:normal">L’anatomie du logo</span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:5.0cqw;color:#6c805f;line-height:normal">.</span></span></h2>
+<p class="t" style="position:absolute;left:6.0938cqw;top:79.7917cqw;width:37.1875cqw;height:25.1042cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:400;font-size:1.25cqw;color:#000000;line-height:normal">Le logo de Flore associe un pictogramme floral dessiné 
+à la main et un logotype italique aux formes organiques. 
 
-<!-- ============ Marque ============ -->
-<section class="marque" id="marque">
-  <div class="marque__logo"><img src="assets/svg/logo-blanc.svg" alt="Logo Flore en blanc"></div>
-  <div class="marque__texte">
-    <div><h3>Qui sommes-nous ?</h3><p>Flore est une savonnerie artisanale établie à Vancouver. Chaque savon est fabriqué à la main, en petits lots, à partir d’ingrédients naturels et de plantes séchées.</p></div>
-    <div><h3>Mission</h3><p>Offrir des soins simples, doux et 100 % naturels qui transforment un geste quotidien en un moment de bien-être.</p></div>
-    <div><h3>Valeurs</h3><p>Naturel · Doux · Bienveillant · Fait main · Local</p></div>
-    <div><h3>Personnalité</h3><p>Chaleureuse, authentique, apaisante, poétique, accessible.</p></div>
-  </div>
+Le pictogramme évoque une tige qui pousse et s’enracine, symbole d’un produit issu de la terre. Le logo ne doit jamais être redessiné : utilisez uniquement les fichiers officiels fournis.
+
+</span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:1.25cqw;color:#000000;line-height:normal">
+Couleurs
+
+</span></p>
+<div aria-hidden="true" style="position:absolute;left:6.0938cqw;top:96.9271cqw;width:11.875cqw;height:12.3438cqw;background:#ffffff;border-radius:0.5208cqw;box-shadow:0 0 0.2083cqw 0.1042cqw rgba(0,0,0,0.25)"></div>
+<div aria-hidden="true" style="position:absolute;left:6.7708cqw;top:97.7604cqw;width:10.5208cqw;height:6.875cqw;background:#6c805f"></div>
+<p class="t" style="position:absolute;left:6.7708cqw;top:106.7708cqw;width:2.9167cqw;height:0.9896cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:0.8333cqw;color:#000000;line-height:normal">Sauge</span></p>
+<p class="t" style="position:absolute;left:13.4896cqw;top:106.7708cqw;width:3.8021cqw;height:0.9896cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:500;font-size:0.8333cqw;color:#000000;line-height:normal">#6C805F</span></p>
+<div aria-hidden="true" style="position:absolute;left:20.0cqw;top:96.9271cqw;width:11.875cqw;height:12.3438cqw;background:#ffffff;border-radius:0.5208cqw;box-shadow:0 0 0.2083cqw 0.1042cqw rgba(0,0,0,0.25)"></div>
+<div aria-hidden="true" style="position:absolute;left:20.6771cqw;top:97.7604cqw;width:10.5208cqw;height:6.875cqw;background:#f6f0e4"></div>
+<p class="t" style="position:absolute;left:20.6771cqw;top:106.7708cqw;width:2.9167cqw;height:0.9896cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:0.8333cqw;color:#000000;line-height:normal">Crème</span></p>
+<p class="t" style="position:absolute;left:27.3958cqw;top:106.7708cqw;width:3.8021cqw;height:0.9896cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:500;font-size:0.8333cqw;color:#000000;line-height:normal">#F6F0E4</span></p>
+<div aria-hidden="true" style="position:absolute;left:49.4271cqw;top:68.2292cqw;width:48.2812cqw;height:34.8958cqw;background:#f6f0e4;border-radius:3.2812cqw;box-shadow:0 0 0.5208cqw 0.1562cqw rgba(0,0,0,0.25)"></div>
+<img src="svg/33c2dd9280.svg" alt="Logo principal Flore" width="817" height="391" loading="lazy" decoding="async" style="position:absolute;left:52.2917cqw;top:75.5208cqw;width:42.5521cqw;height:20.3646cqw">
+<h2 class="t" style="position:absolute;left:6.0938cqw;top:116.9792cqw;width:36.3542cqw;height:13.0729cqw;white-space:pre-wrap;text-align:left;display:flex;flex-direction:column;justify-content:center"><span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:5.0cqw;color:#000000;line-height:normal">Construction</span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:5.0cqw;color:#6c805f;line-height:normal">.</span></span></h2>
+<h2 class="t" style="position:absolute;left:6.0938cqw;top:166.1979cqw;width:36.3542cqw;height:13.0729cqw;white-space:pre-wrap;text-align:left;display:flex;flex-direction:column;justify-content:center"><span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:5.0cqw;color:#000000;line-height:normal">Variantes</span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:5.0cqw;color:#6c805f;line-height:normal">.</span></span></h2>
+<h2 class="t" style="position:absolute;left:6.0938cqw;top:264.2188cqw;width:47.9167cqw;height:13.0729cqw;white-space:pre-wrap;text-align:left;display:flex;flex-direction:column;justify-content:center"><span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:5.0cqw;color:#000000;line-height:normal">Variantes parfum</span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:5.0cqw;color:#7a698f;line-height:normal">.</span></span></h2>
+<div aria-hidden="true" style="position:absolute;left:25.2604cqw;top:130.7292cqw;width:68.75cqw;height:27.7604cqw;background:#f6f0e4;border-radius:3.2812cqw;box-shadow:0 0 0.5208cqw 0.1562cqw rgba(0,0,0,0.25)"></div>
+<div style="position:absolute;left:28.75cqw;top:134.4271cqw;width:42.5521cqw;height:20.3646cqw;overflow:hidden"><img src="svg/e670db36bf.svg" alt="" aria-hidden="true" width="259" height="391" loading="lazy" decoding="async" style="position:absolute;left:0;top:0;width:13.4896cqw;height:20.3646cqw"><img src="svg/a9c66fc692.svg" alt="" aria-hidden="true" width="664" height="221" loading="lazy" decoding="async" style="position:absolute;left:7.9839cqw;top:6.5698cqw;width:34.5833cqw;height:11.5104cqw"><img src="svg/07aa00520b.svg" alt="" aria-hidden="true" width="24" height="144" loading="lazy" decoding="async" style="position:absolute;left:25.6484cqw;top:10.0521cqw;width:1.25cqw;height:7.5cqw"><p class="t" style="position:absolute;left:25.2604cqw;top:13.0208cqw;width:0.7812cqw;height:1.5104cqw;white-space:pre-wrap;text-align:left;display:flex;flex-direction:column;justify-content:flex-end"><span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:1.25cqw;color:#f54245;line-height:normal">x</span></span></p></div>
+<div aria-hidden="true" style="position:absolute;left:25.2604cqw;width:68.8542cqw;top:134.401cqw;height:0;border-top:0.0521cqw solid #9af3fe"></div>
+<div aria-hidden="true" style="position:absolute;left:25.2604cqw;width:68.6458cqw;top:140.9635cqw;height:0;border-top:0.0521cqw solid #95f3ff"></div>
+<div aria-hidden="true" style="position:absolute;left:25.2604cqw;width:68.75cqw;top:144.4531cqw;height:0;border-top:0.0521cqw solid #ff9597"></div>
+<div aria-hidden="true" style="position:absolute;left:25.2604cqw;width:68.6979cqw;top:151.9531cqw;height:0;border-top:0.0521cqw solid #ff9597"></div>
+<div aria-hidden="true" style="position:absolute;left:25.2604cqw;width:68.6458cqw;top:154.7656cqw;height:0;border-top:0.0521cqw solid #95f3ff"></div>
+<p class="t" style="position:absolute;left:76.0938cqw;top:131.7708cqw;width:16.6667cqw;height:2.6562cqw;white-space:pre-wrap;text-align:left;display:flex;flex-direction:column;justify-content:flex-end"><span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:500;font-size:1.25cqw;color:#0ddbf6;line-height:normal">Haut du pictogramme</span></span></p>
+<p class="t" style="position:absolute;left:76.0938cqw;top:138.125cqw;width:16.6667cqw;height:2.6562cqw;white-space:pre-wrap;text-align:left;display:flex;flex-direction:column;justify-content:flex-end"><span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:500;font-size:1.25cqw;color:#0ddbf6;line-height:normal">Capitales</span></span></p>
+<p class="t" style="position:absolute;left:76.0938cqw;top:142.8646cqw;width:16.6667cqw;height:1.5104cqw;white-space:pre-wrap;text-align:left;display:flex;flex-direction:column;justify-content:flex-end"><span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:500;font-size:1.25cqw;color:#f54245;line-height:normal">Zone d’x</span></span></p>
+<p class="t" style="position:absolute;left:76.0938cqw;top:149.2188cqw;width:16.6667cqw;height:2.6562cqw;white-space:pre-wrap;text-align:left;display:flex;flex-direction:column;justify-content:flex-end"><span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:500;font-size:1.25cqw;color:#f54245;line-height:normal">Ligne de base</span></span></p>
+<p class="t" style="position:absolute;left:76.0938cqw;top:152.4479cqw;width:16.6667cqw;height:2.3438cqw;white-space:pre-wrap;text-align:left;display:flex;flex-direction:column;justify-content:flex-end"><span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:500;font-size:1.25cqw;color:#0ddbf6;line-height:normal">Bas des racines</span></span></p>
+<p class="t" style="position:absolute;left:6.0938cqw;top:132.5521cqw;width:17.6562cqw;height:17.6042cqw;white-space:pre-wrap;text-align:left;display:flex;flex-direction:column;justify-content:flex-end"><span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:500;font-size:1.25cqw;color:#000000;line-height:normal">x = hauteur du « o »  
+</span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:400;font-size:1.25cqw;color:#000000;line-height:normal">
+Le logotype utilise une typographie italique aux formes organiques, conçue pour évoquer le geste de la main. Ses légères variations de hauteur sont voulues : </span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:600;font-size:1.25cqw;color:#000000;line-height:normal">ne pas redresser ni réaligner les lettres.</span></span></p>
+<img src="svg/22c6e2760b.svg" alt="Variante du logo Flore" width="549" height="342" loading="lazy" decoding="async" style="position:absolute;left:13.8021cqw;top:179.5312cqw;width:28.5938cqw;height:17.8125cqw">
+<img src="svg/90965c49df.svg" alt="Variante du logo Flore" width="549" height="342" loading="lazy" decoding="async" style="position:absolute;left:13.8021cqw;top:199.4792cqw;width:28.5938cqw;height:17.8125cqw">
+<img src="svg/a7b864e67b.svg" alt="Variante du logo Flore" width="549" height="342" loading="lazy" decoding="async" style="position:absolute;left:13.8021cqw;top:219.4271cqw;width:28.5938cqw;height:17.8125cqw">
+<img src="svg/400c8ef41e.svg" alt="Variante du logo Flore" width="549" height="342" loading="lazy" decoding="async" style="position:absolute;left:13.8021cqw;top:239.375cqw;width:28.5938cqw;height:17.8125cqw">
+<img src="svg/bc07971474.svg" alt="Variante du logo Flore" width="491" height="285" loading="lazy" decoding="async" style="position:absolute;left:60.6771cqw;top:182.5cqw;width:25.5729cqw;height:14.8438cqw">
+<img src="svg/bcaf54f141.svg" alt="Variante du logo Flore" width="491" height="285" loading="lazy" decoding="async" style="position:absolute;left:60.6771cqw;top:202.4479cqw;width:25.5729cqw;height:14.8438cqw">
+<img src="svg/71b9a2060a.svg" alt="Variante du logo Flore" width="491" height="285" loading="lazy" decoding="async" style="position:absolute;left:60.6771cqw;top:222.3958cqw;width:25.5729cqw;height:14.8438cqw">
+<img src="svg/787cb8aadc.svg" alt="Variante du logo Flore" width="491" height="285" loading="lazy" decoding="async" style="position:absolute;left:60.6771cqw;top:242.3438cqw;width:25.5729cqw;height:14.8438cqw">
+<img src="svg/69580f935a.svg" alt="Variante du logo Flore" width="271" height="342" loading="lazy" decoding="async" style="position:absolute;left:44.4271cqw;top:179.5312cqw;width:14.1146cqw;height:17.8125cqw">
+<img src="svg/4a918198ac.svg" alt="Variante du logo Flore" width="271" height="342" loading="lazy" decoding="async" style="position:absolute;left:44.4271cqw;top:199.4792cqw;width:14.1146cqw;height:17.8125cqw">
+<img src="svg/402ac513e3.svg" alt="Variante du logo Flore" width="271" height="342" loading="lazy" decoding="async" style="position:absolute;left:44.4271cqw;top:219.4271cqw;width:14.1146cqw;height:17.8125cqw">
+<img src="svg/529a6b2c00.svg" alt="Variante du logo Flore" width="271" height="342" loading="lazy" decoding="async" style="position:absolute;left:44.0104cqw;top:239.375cqw;width:14.1146cqw;height:17.8125cqw">
+<img src="svg/7fde8445b7.svg" alt="Variante du logo Flore" width="549" height="342" loading="lazy" decoding="async" style="position:absolute;left:13.8021cqw;top:277.5521cqw;width:28.5938cqw;height:17.8125cqw">
+<img src="svg/eddb42e65d.svg" alt="Variante du logo Flore" width="549" height="342" loading="lazy" decoding="async" style="position:absolute;left:13.8021cqw;top:297.5cqw;width:28.5938cqw;height:17.8125cqw">
+<img src="svg/c18c2cc1fd.svg" alt="Variante du logo Flore" width="549" height="342" loading="lazy" decoding="async" style="position:absolute;left:13.8021cqw;top:317.4479cqw;width:28.5938cqw;height:17.8125cqw">
+<img src="svg/092d8f94fc.svg" alt="Variante du logo Flore" width="549" height="342" loading="lazy" decoding="async" style="position:absolute;left:13.8021cqw;top:337.3958cqw;width:28.5938cqw;height:17.8125cqw">
+<img src="svg/c87f30cbb7.svg" alt="Variante du logo Flore" width="491" height="285" loading="lazy" decoding="async" style="position:absolute;left:60.6771cqw;top:280.5208cqw;width:25.5729cqw;height:14.8438cqw">
+<img src="svg/cda3edeb0d.svg" alt="Variante du logo Flore" width="491" height="285" loading="lazy" decoding="async" style="position:absolute;left:60.6771cqw;top:300.4688cqw;width:25.5729cqw;height:14.8438cqw">
+<img src="svg/ac70b8aba9.svg" alt="Variante du logo Flore" width="491" height="285" loading="lazy" decoding="async" style="position:absolute;left:60.6771cqw;top:320.4167cqw;width:25.5729cqw;height:14.8438cqw">
+<img src="svg/90910b464b.svg" alt="Variante du logo Flore" width="491" height="285" loading="lazy" decoding="async" style="position:absolute;left:60.6771cqw;top:340.3646cqw;width:25.5729cqw;height:14.8438cqw">
+<img src="svg/40ac399bac.svg" alt="Variante du logo Flore" width="271" height="342" loading="lazy" decoding="async" style="position:absolute;left:44.4271cqw;top:277.5521cqw;width:14.1146cqw;height:17.8125cqw">
+<img src="svg/f8c36b4ea2.svg" alt="Variante du logo Flore" width="271" height="342" loading="lazy" decoding="async" style="position:absolute;left:44.4271cqw;top:297.5cqw;width:14.1146cqw;height:17.8125cqw">
+<img src="svg/623fce2c5e.svg" alt="Variante du logo Flore" width="271" height="342" loading="lazy" decoding="async" style="position:absolute;left:44.4271cqw;top:317.4479cqw;width:14.1146cqw;height:17.8125cqw">
+<img src="svg/2eb4d87552.svg" alt="Variante du logo Flore" width="271" height="342" loading="lazy" decoding="async" style="position:absolute;left:44.0104cqw;top:337.3958cqw;width:14.1146cqw;height:17.8125cqw">
 </section>
-
-<section class="quote-band" style="background-image:url('assets/img/ton.jpg')">
-  <div>
-    <h3>Ton de voix</h3>
-    <p class="glass">Flore parle comme une amie herboriste : avec douceur, simplicité et sincérité. Phrases courtes, vocabulaire sensoriel (parfum, texture, saison), vouvoiement constant.</p>
-  </div>
+<section id="zone" class="s" aria-label="Zone de protection et tailles minimales" style="height:181.0417cqw">
+<img src="img/zone-de-protection.jpg" alt="" width="1920" height="1094" loading="lazy" decoding="async" style="position:absolute;left:0;top:0;width:100.0cqw;height:56.9792cqw;object-fit:cover">
+<h2 class="t" style="position:absolute;left:8.125cqw;top:21.9792cqw;width:83.75cqw;height:13.0729cqw;white-space:pre-wrap;text-align:center;display:flex;flex-direction:column;justify-content:center"><span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:5.0cqw;color:#ffffff;line-height:normal">Zone de protection 
+&amp; tailles minimales</span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:5.0cqw;color:#6c805f;line-height:normal">.</span></span></h2>
+<div aria-hidden="true" style="position:absolute;left:0;top:56.0417cqw;width:100.0cqw;height:125.0cqw;background:#d9d9d9"></div>
+<h2 class="t" style="position:absolute;left:6.0938cqw;top:57.0312cqw;width:52.1875cqw;height:16.3542cqw;white-space:pre-wrap;text-align:left;display:flex;flex-direction:column;justify-content:center"><span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:5.0cqw;color:#000000;line-height:normal">Zone de protection</span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:5.0cqw;color:#6c805f;line-height:normal">.</span></span></h2>
+<div aria-hidden="true" style="position:absolute;left:37.0833cqw;top:71.9271cqw;width:60.9375cqw;height:42.2396cqw;background:#f6f0e4;border-radius:3.2812cqw;box-shadow:0 0 0.5208cqw 0.1562cqw rgba(0,0,0,0.25)"></div>
+<div aria-hidden="true" style="position:absolute;left:45.9375cqw;top:79.9479cqw;width:43.3854cqw;height:26.25cqw;background:rgba(247,215,215,0.55);border:0.0521cqw solid #ff0000"></div>
+<div aria-hidden="true" style="position:absolute;left:51.1458cqw;top:85.1562cqw;width:32.9688cqw;height:15.7812cqw;background:#f6f0e4;border:0.0521cqw solid #ff0000"></div>
+<img src="svg/abba4a854c.svg" alt="Logo Flore" width="633" height="303" loading="lazy" decoding="async" style="position:absolute;left:51.1458cqw;top:85.1562cqw;width:32.9688cqw;height:15.7812cqw">
+<img src="svg/697d3b7a85.svg" alt="" aria-hidden="true" width="115" height="101" loading="lazy" decoding="async" style="position:absolute;left:65.6406cqw;top:79.9542cqw;width:5.9896cqw;height:5.2604cqw">
+<img src="svg/697d3b7a85.svg" alt="" aria-hidden="true" width="115" height="101" loading="lazy" decoding="async" style="position:absolute;left:65.6406cqw;top:100.9437cqw;width:5.9896cqw;height:5.2604cqw">
+<img src="svg/672bf82835.svg" alt="" aria-hidden="true" width="101" height="115" loading="lazy" decoding="async" style="position:absolute;left:45.9375cqw;top:92.6562cqw;width:5.2604cqw;height:5.9896cqw">
+<img src="svg/672bf82835.svg" alt="" aria-hidden="true" width="101" height="115" loading="lazy" decoding="async" style="position:absolute;left:84.1146cqw;top:92.6562cqw;width:5.2604cqw;height:5.9896cqw">
+<div aria-hidden="true" style="position:absolute;left:45.9375cqw;top:92.6562cqw;width:5.2604cqw;height:5.9896cqw;background:rgba(217,217,217,0);border:0.0521cqw dashed #f54245"></div>
+<div aria-hidden="true" style="position:absolute;left:65.6307cqw;top:85.212cqw;width:5.2573cqw;height:5.9896cqw;transform:matrix(0,-1,1,0,0,0);transform-origin:0 0;background:rgba(217,217,217,0);border:0.0521cqw dashed #f54245"></div>
+<div aria-hidden="true" style="position:absolute;left:65.6307cqw;top:106.1495cqw;width:5.2573cqw;height:5.9896cqw;transform:matrix(0,-1,1,0,0,0);transform-origin:0 0;background:rgba(217,217,217,0);border:0.0521cqw dashed #f54245"></div>
+<img src="svg/f5ab761e00.svg" alt="" aria-hidden="true" width="101" height="116" loading="lazy" decoding="async" style="position:absolute;left:84.0625cqw;top:92.6042cqw;width:5.2604cqw;height:6.0417cqw">
+<p class="t" style="position:absolute;left:6.0938cqw;top:74.6875cqw;width:27.2396cqw;height:7.5cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:500;font-size:1.25cqw;color:#000000;line-height:normal">x = hauteur du « o »  
+</span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:400;font-size:1.25cqw;color:#000000;line-height:normal">
+Un espace libre de 1x doit entourer le logo. Aucun texte, aucune image ni aucun bord ne doit entrer dans cette zone.</span></p>
+<h2 class="t" style="position:absolute;left:6.0938cqw;top:114.0104cqw;width:42.9688cqw;height:18.0729cqw;white-space:pre-wrap;text-align:left;display:flex;flex-direction:column;justify-content:center"><span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:5.0cqw;color:#000000;line-height:normal">Taille minimale</span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:5.0cqw;color:#6c805f;line-height:normal">.</span></span></h2>
+<p class="t" style="position:absolute;left:48.1771cqw;top:95.2604cqw;width:0.8333cqw;height:1.0938cqw;white-space:pre-wrap;text-align:left;display:flex;flex-direction:column;justify-content:flex-end"><span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:1.25cqw;color:#ff0000;line-height:normal">x</span></span></p>
+<p class="t" style="position:absolute;left:68.2292cqw;top:102.9688cqw;width:0.8333cqw;height:1.0938cqw;white-space:pre-wrap;text-align:left;display:flex;flex-direction:column;justify-content:flex-end"><span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:1.25cqw;color:#ff0000;line-height:normal">x</span></span></p>
+<p class="t" style="position:absolute;left:86.3021cqw;top:95.2604cqw;width:0.8333cqw;height:1.0938cqw;white-space:pre-wrap;text-align:left;display:flex;flex-direction:column;justify-content:flex-end"><span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:1.25cqw;color:#ff0000;line-height:normal">x</span></span></p>
+<p class="t" style="position:absolute;left:68.125cqw;top:82.0312cqw;width:0.8333cqw;height:1.0938cqw;white-space:pre-wrap;text-align:left;display:flex;flex-direction:column;justify-content:flex-end"><span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:1.25cqw;color:#ff0000;line-height:normal">x</span></span></p>
+<h3 class="t" style="position:absolute;left:16.7188cqw;top:141.0938cqw;width:14.4792cqw;height:2.9167cqw;white-space:pre-wrap;text-align:left;display:flex;flex-direction:column;justify-content:center"><span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:1.875cqw;color:#000000;line-height:normal">Logo principal</span></span></h3>
+<h3 class="t" style="position:absolute;left:68.5417cqw;top:162.2917cqw;width:14.4792cqw;height:2.9167cqw;white-space:pre-wrap;text-align:center;display:flex;flex-direction:column;justify-content:center"><span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:1.875cqw;color:#000000;line-height:normal">Logo parfums</span></span></h3>
+<h3 class="t" style="position:absolute;left:40.0cqw;top:141.0938cqw;width:18.2812cqw;height:2.9167cqw;white-space:pre-wrap;text-align:left;display:flex;flex-direction:column;justify-content:center"><span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:1.875cqw;color:#000000;line-height:normal">Pictogramme seul</span></span></h3>
+<h3 class="t" style="position:absolute;left:16.9792cqw;top:162.2917cqw;width:14.4792cqw;height:2.9167cqw;white-space:pre-wrap;text-align:left;display:flex;flex-direction:column;justify-content:center"><span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:1.875cqw;color:#000000;line-height:normal">Logotype seul</span></span></h3>
+<h3 class="t" style="position:absolute;left:41.9792cqw;top:162.2917cqw;width:14.4792cqw;height:2.9167cqw;white-space:pre-wrap;text-align:center;display:flex;flex-direction:column;justify-content:center"><span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:1.875cqw;color:#000000;line-height:normal">Renversée</span></span></h3>
+<h3 class="t" style="position:absolute;left:68.5417cqw;top:141.0938cqw;width:13.6458cqw;height:2.9167cqw;white-space:pre-wrap;text-align:left;display:flex;flex-direction:column;justify-content:center"><span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:1.875cqw;color:#000000;line-height:normal">Monochrome</span></span></h3>
+<p class="t" style="position:absolute;left:11.4583cqw;top:144.9479cqw;width:25.2604cqw;height:4.4792cqw;white-space:pre-wrap;text-align:center"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:400;font-size:1.25cqw;color:#000000;line-height:normal">Print 30 mm
+Screen 150 px
+Mesurer par largeur
+</span></p>
+<p class="t" style="position:absolute;left:63.2812cqw;top:166.1458cqw;width:25.2604cqw;height:4.4792cqw;white-space:pre-wrap;text-align:center"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:400;font-size:1.25cqw;color:#000000;line-height:normal">Print 30 mm
+Screen 150 px
+Mesurer par largeur
+</span></p>
+<p class="t" style="position:absolute;left:36.7188cqw;top:144.9479cqw;width:24.2188cqw;height:4.4792cqw;white-space:pre-wrap;text-align:center"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:400;font-size:1.25cqw;color:#000000;line-height:normal">Print 12 mm
+Screen 48 px
+Mesurer par hauteur
+</span></p>
+<p class="t" style="position:absolute;left:11.7188cqw;top:166.1458cqw;width:25.0cqw;height:4.4792cqw;white-space:pre-wrap;text-align:center"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:400;font-size:1.25cqw;color:#000000;line-height:normal">Print 20 mm
+Screen 100 px
+Mesurer par largeur
+</span></p>
+<p class="t" style="position:absolute;left:36.7188cqw;top:166.1458cqw;width:25.0cqw;height:4.4792cqw;white-space:pre-wrap;text-align:center"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:400;font-size:1.25cqw;color:#000000;line-height:normal">Print 35 mm
+Screen 180 px
+Mesurer par largeur
+</span></p>
+<p class="t" style="position:absolute;left:60.9375cqw;top:144.9479cqw;width:26.875cqw;height:4.4792cqw;white-space:pre-wrap;text-align:center"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:400;font-size:1.25cqw;color:#000000;line-height:normal">Print 25 mm
+Screen 120 px
+Mesurer par largeur
+</span></p>
+<img src="svg/f465a1ac65.svg" alt="" aria-hidden="true" width="224" height="146" loading="lazy" decoding="async" style="position:absolute;left:18.125cqw;top:133.4375cqw;width:11.6667cqw;height:7.6042cqw">
+<img src="svg/dbfdeb508b.svg" alt="" aria-hidden="true" width="224" height="146" loading="lazy" decoding="async" style="position:absolute;left:69.9479cqw;top:154.6354cqw;width:11.6667cqw;height:7.6042cqw">
+<img src="svg/4d95a03be3.svg" alt="" aria-hidden="true" width="83" height="100" loading="lazy" decoding="async" style="position:absolute;left:46.9792cqw;top:136.1458cqw;width:4.3229cqw;height:5.2083cqw">
+<img src="svg/bc84088cd5.svg" alt="" aria-hidden="true" width="187" height="110" loading="lazy" decoding="async" style="position:absolute;left:70.4688cqw;top:135.3125cqw;width:9.7396cqw;height:5.7292cqw">
+<img src="svg/66ed796f4a.svg" alt="" aria-hidden="true" width="263" height="163" loading="lazy" decoding="async" style="position:absolute;left:42.3438cqw;top:153.8021cqw;width:13.6979cqw;height:8.4896cqw">
+<div aria-hidden="true" style="position:absolute;left:20.1042cqw;top:157.7604cqw;width:7.1875cqw;height:3.8542cqw;background:#f6f0e4;border-radius:0.7812cqw;box-shadow:0 0 0.5208cqw 0.1562cqw rgba(0,0,0,0.25)"></div>
+<img src="svg/d5255ec20d.svg" alt="" aria-hidden="true" width="100" height="34" loading="lazy" decoding="async" style="position:absolute;left:21.0938cqw;top:158.9062cqw;width:5.2083cqw;height:1.7708cqw">
 </section>
-
-<section class="public">
-  <img class="public-photo" src="assets/img/mains.jpg" alt="Mains tenant des plantes séchées">
-  <div class="section section--gris">
-    <div class="wrap two-col">
-      <h2 class="titre">Public cible</h2>
-      <div>
-        <h4>Public cible <span>primaire</span></h4>
-        <p>Femmes et hommes de 25 à 45 ans, urbains, sensibles à l’environnement et au bien-être. Ils lisent les étiquettes, privilégient les ingrédients naturels et préfèrent acheter local et fait main plutôt qu’industriel. Ils sont prêts à payer un peu plus pour un produit authentique et bien emballé.</p>
-        <h4 style="margin-top:28px">Public cible <span>secondaire</span></h4>
-        <p>Personnes à la recherche d’un cadeau (fêtes, remerciements, anniversaires), attirées par les coffrets et les éditions saisonnières.</p>
-      </div>
-    </div>
-  </div>
+<section id="couleurs" class="s" aria-label="Couleurs" style="height:389.2708cqw">
+<img src="img/couleurs.jpg" alt="" width="1919" height="1094" loading="lazy" decoding="async" style="position:absolute;left:0.0521cqw;top:0;width:100.0cqw;height:56.9792cqw;object-fit:cover">
+<h2 class="t" style="position:absolute;left:8.1771cqw;top:21.9792cqw;width:83.75cqw;height:13.0729cqw;white-space:pre-wrap;text-align:center;display:flex;flex-direction:column;justify-content:center"><span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:5.0cqw;color:#ffffff;line-height:normal">Couleurs</span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:5.0cqw;color:#6c805f;line-height:normal">.</span></span></h2>
+<div aria-hidden="true" style="position:absolute;left:0;top:56.9792cqw;width:100.0cqw;height:78.2812cqw;background:#d9d9d9"></div>
+<h2 class="t" style="position:absolute;left:6.0938cqw;top:56.9792cqw;width:48.0208cqw;height:26.4062cqw;white-space:pre-wrap;text-align:left;display:flex;flex-direction:column;justify-content:center"><span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:5.0cqw;color:#000000;line-height:normal">Palette principale « parfums »</span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:5.0cqw;color:#6c805f;line-height:normal">.</span></span></h2>
+<p class="t" style="position:absolute;left:6.0938cqw;top:79.6875cqw;width:37.7604cqw;height:2.9688cqw;white-space:pre-wrap;text-align:left;display:flex;flex-direction:column;justify-content:center"><span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:400;font-size:1.25cqw;color:#000000;line-height:normal">Chaque couleur évoque un parfum de savon. </span></span></p>
+<div aria-hidden="true" style="position:absolute;left:4.0625cqw;top:91.8505cqw;width:16.4583cqw;height:18.587cqw;background:#ffffff;border-radius:0.5208cqw;box-shadow:0 0 0.2083cqw 0.1042cqw rgba(0,0,0,0.25)"></div>
+<div aria-hidden="true" style="position:absolute;left:5.001cqw;top:93.1052cqw;width:14.5812cqw;height:10.3521cqw;background:#6c805f"></div>
+<p class="t" style="position:absolute;left:5.001cqw;top:106.6729cqw;width:4.0422cqw;height:1.4901cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:0.8333cqw;color:#000000;line-height:normal">Sauge</span></p>
+<p class="t" style="position:absolute;left:14.313cqw;top:106.6729cqw;width:5.2698cqw;height:1.4901cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:500;font-size:0.8333cqw;color:#000000;line-height:normal">#6C805F</span></p>
+<div aria-hidden="true" style="position:absolute;left:25.6771cqw;top:91.9453cqw;width:16.4583cqw;height:15.2844cqw;background:#ffffff;border-radius:0.5208cqw;box-shadow:0 0 0.2083cqw 0.1042cqw rgba(0,0,0,0.25)"></div>
+<div aria-hidden="true" style="position:absolute;left:26.6156cqw;top:92.9771cqw;width:14.5812cqw;height:8.5125cqw;background:#b5707a"></div>
+<p class="t" style="position:absolute;left:26.6146cqw;top:104.1385cqw;width:6.1979cqw;height:1.8505cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:0.8333cqw;color:#000000;line-height:normal">Rose 
+poussiéreux</span></p>
+<p class="t" style="position:absolute;left:35.9276cqw;top:104.1344cqw;width:5.2698cqw;height:1.2255cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:500;font-size:0.8333cqw;color:#000000;line-height:normal">#B5707A</span></p>
+<div aria-hidden="true" style="position:absolute;left:43.5938cqw;top:91.9453cqw;width:16.4583cqw;height:15.2844cqw;background:#ffffff;border-radius:0.5208cqw;box-shadow:0 0 0.2083cqw 0.1042cqw rgba(0,0,0,0.25)"></div>
+<div aria-hidden="true" style="position:absolute;left:44.5323cqw;top:92.9771cqw;width:14.5812cqw;height:8.5125cqw;background:#7a6a8f"></div>
+<p class="t" style="position:absolute;left:44.5323cqw;top:104.1344cqw;width:4.0422cqw;height:1.2255cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:0.8333cqw;color:#000000;line-height:normal">Lavande</span></p>
+<p class="t" style="position:absolute;left:53.8443cqw;top:104.1344cqw;width:5.2698cqw;height:1.2255cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:500;font-size:0.8333cqw;color:#000000;line-height:normal">#7A6A8F</span></p>
+<div aria-hidden="true" style="position:absolute;left:61.5104cqw;top:91.9453cqw;width:16.4583cqw;height:15.2844cqw;background:#ffffff;border-radius:0.5208cqw;box-shadow:0 0 0.2083cqw 0.1042cqw rgba(0,0,0,0.25)"></div>
+<div aria-hidden="true" style="position:absolute;left:62.449cqw;top:92.9771cqw;width:14.5812cqw;height:8.5125cqw;background:#b5664a"></div>
+<p class="t" style="position:absolute;left:62.4479cqw;top:104.1385cqw;width:4.0625cqw;height:1.8505cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:0.8333cqw;color:#000000;line-height:normal">Orange
+argile</span></p>
+<p class="t" style="position:absolute;left:71.7609cqw;top:104.1344cqw;width:5.2698cqw;height:1.2255cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:500;font-size:0.8333cqw;color:#000000;line-height:normal">#B5664A</span></p>
+<div aria-hidden="true" style="position:absolute;left:79.4271cqw;top:91.9453cqw;width:16.4583cqw;height:15.2844cqw;background:#ffffff;border-radius:0.5208cqw;box-shadow:0 0 0.2083cqw 0.1042cqw rgba(0,0,0,0.25)"></div>
+<div aria-hidden="true" style="position:absolute;left:80.3656cqw;top:92.9771cqw;width:14.5812cqw;height:8.5125cqw;background:#304b3a"></div>
+<p class="t" style="position:absolute;left:80.3656cqw;top:104.1344cqw;width:4.0422cqw;height:1.2255cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:0.8333cqw;color:#000000;line-height:normal">Forêt</span></p>
+<p class="t" style="position:absolute;left:89.6776cqw;top:104.1344cqw;width:5.2698cqw;height:1.2255cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:500;font-size:0.8333cqw;color:#000000;line-height:normal">#304B3A</span></p>
+<div aria-hidden="true" style="position:absolute;left:43.5938cqw;top:115.274cqw;width:16.4583cqw;height:15.2844cqw;background:#ffffff;border-radius:0.5208cqw;box-shadow:0 0 0.2083cqw 0.1042cqw rgba(0,0,0,0.25)"></div>
+<div aria-hidden="true" style="position:absolute;left:44.5323cqw;top:116.3057cqw;width:14.5812cqw;height:8.5125cqw;background:#f8f4ec"></div>
+<p class="t" style="position:absolute;left:44.5323cqw;top:127.4625cqw;width:4.0422cqw;height:1.2255cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:0.8333cqw;color:#000000;line-height:normal">Crème lavande</span></p>
+<p class="t" style="position:absolute;left:53.8443cqw;top:127.4625cqw;width:5.2698cqw;height:1.2255cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:500;font-size:0.8333cqw;color:#000000;line-height:normal">#F8F4EC</span></p>
+<div aria-hidden="true" style="position:absolute;left:61.5104cqw;top:115.274cqw;width:16.4583cqw;height:15.2844cqw;background:#ffffff;border-radius:0.5208cqw;box-shadow:0 0 0.2083cqw 0.1042cqw rgba(0,0,0,0.25)"></div>
+<div aria-hidden="true" style="position:absolute;left:62.449cqw;top:116.3057cqw;width:14.5812cqw;height:8.5125cqw;background:#f6f0e4"></div>
+<p class="t" style="position:absolute;left:62.449cqw;top:127.4625cqw;width:4.0422cqw;height:1.2255cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:0.8333cqw;color:#000000;line-height:normal">Crème</span></p>
+<p class="t" style="position:absolute;left:71.7609cqw;top:127.4625cqw;width:5.2698cqw;height:1.2255cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:500;font-size:0.8333cqw;color:#000000;line-height:normal">#F6F0E4</span></p>
+<div aria-hidden="true" style="position:absolute;left:79.4271cqw;top:115.274cqw;width:16.4583cqw;height:15.2844cqw;background:#ffffff;border-radius:0.5208cqw;box-shadow:0 0 0.2083cqw 0.1042cqw rgba(0,0,0,0.25)"></div>
+<div aria-hidden="true" style="position:absolute;left:80.3656cqw;top:116.3057cqw;width:14.5812cqw;height:8.5125cqw;background:#f6f0e4"></div>
+<p class="t" style="position:absolute;left:80.3646cqw;top:127.4667cqw;width:5.4167cqw;height:1.2333cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:0.8333cqw;color:#000000;line-height:normal">Crème forêt</span></p>
+<p class="t" style="position:absolute;left:89.6776cqw;top:127.4625cqw;width:5.2698cqw;height:1.2255cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:500;font-size:0.8333cqw;color:#000000;line-height:normal">#F6F0E4</span></p>
+<div aria-hidden="true" style="position:absolute;left:25.6771cqw;top:115.274cqw;width:16.4583cqw;height:15.2844cqw;background:#ffffff;border-radius:0.5208cqw;box-shadow:0 0 0.2083cqw 0.1042cqw rgba(0,0,0,0.25)"></div>
+<div aria-hidden="true" style="position:absolute;left:26.6156cqw;top:116.3057cqw;width:14.5812cqw;height:8.5125cqw;background:#fbf1ee"></div>
+<p class="t" style="position:absolute;left:26.6146cqw;top:127.4667cqw;width:5.7292cqw;height:1.2333cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:0.8333cqw;color:#000000;line-height:normal">Crème rose</span></p>
+<p class="t" style="position:absolute;left:35.9276cqw;top:127.4625cqw;width:5.2698cqw;height:1.2255cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:500;font-size:0.8333cqw;color:#000000;line-height:normal">#FBF1EE</span></p>
+<div aria-hidden="true" style="position:absolute;left:4.0625cqw;top:111.9859cqw;width:16.4583cqw;height:18.587cqw;background:#ffffff;border-radius:0.5208cqw;box-shadow:0 0 0.2083cqw 0.1042cqw rgba(0,0,0,0.25)"></div>
+<div aria-hidden="true" style="position:absolute;left:5.001cqw;top:113.2406cqw;width:14.5812cqw;height:10.3521cqw;background:#f6f0e4"></div>
+<p class="t" style="position:absolute;left:5.001cqw;top:126.8083cqw;width:4.0422cqw;height:1.4901cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:0.8333cqw;color:#000000;line-height:normal">Crème</span></p>
+<p class="t" style="position:absolute;left:14.313cqw;top:126.8083cqw;width:5.2698cqw;height:1.4901cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:500;font-size:0.8333cqw;color:#000000;line-height:normal">#F6F0E4</span></p>
+<h3 class="t" style="position:absolute;left:4.0625cqw;top:86.6146cqw;width:27.2396cqw;height:3.9583cqw;white-space:pre-wrap;text-align:left;display:flex;flex-direction:column;justify-content:center"><span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:1.875cqw;color:#000000;line-height:normal">Couleurs de base</span></span></h3>
+<h3 class="t" style="position:absolute;left:25.6771cqw;top:86.7188cqw;width:27.2396cqw;height:3.9583cqw;white-space:pre-wrap;text-align:left;display:flex;flex-direction:column;justify-content:center"><span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:1.875cqw;color:#000000;line-height:normal">Couleurs de parfum</span></span></h3>
+<h3 class="t" style="position:absolute;left:25.6771cqw;top:110.2604cqw;width:31.9271cqw;height:3.9583cqw;white-space:pre-wrap;text-align:left;display:flex;flex-direction:column;justify-content:center"><span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:1.875cqw;color:#000000;line-height:normal">Fond associé à chaque parfum</span></span></h3>
+<img src="img/saison-1.jpg" alt="" width="1919" height="561" loading="lazy" decoding="async" style="position:absolute;left:0.0521cqw;top:135.2604cqw;width:100.0521cqw;height:29.2188cqw;object-fit:cover">
+<img src="img/saison-2.jpg" alt="" width="1919" height="561" loading="lazy" decoding="async" style="position:absolute;left:0.0521cqw;top:164.4792cqw;width:100.0521cqw;height:29.2188cqw;object-fit:cover">
+<img src="img/saison-3.jpg" alt="" width="1919" height="561" loading="lazy" decoding="async" style="position:absolute;left:0.0521cqw;top:193.6979cqw;width:100.0521cqw;height:29.2188cqw;object-fit:cover">
+<img src="img/saison-4.jpg" alt="" width="1920" height="561" loading="lazy" decoding="async" style="position:absolute;left:0;top:222.9167cqw;width:100.0521cqw;height:29.2188cqw;object-fit:cover">
+<div aria-hidden="true" style="position:absolute;left:-0.0521cqw;top:250.0521cqw;width:100.0521cqw;height:139.1667cqw;background:#d9d9d9"></div>
+<h2 class="t" style="position:absolute;left:6.1458cqw;top:252.1354cqw;width:54.5833cqw;height:21.5104cqw;white-space:pre-wrap;text-align:left;display:flex;flex-direction:column;justify-content:center"><span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:5.0cqw;color:#000000;line-height:normal">Palette saisonnière</span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:5.0cqw;color:#6c805f;line-height:normal">.</span></span></h2>
+<p class="t" style="position:absolute;left:6.1458cqw;top:269.0625cqw;width:37.8646cqw;height:2.9688cqw;white-space:pre-wrap;text-align:left;display:flex;flex-direction:column;justify-content:center"><span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:400;font-size:1.25cqw;color:#000000;line-height:normal">Réservée aux éditions saisonnières.</span></span></p>
+<p class="t" style="position:absolute;left:6.1458cqw;top:355.4688cqw;width:37.7083cqw;height:2.9688cqw;white-space:pre-wrap;text-align:left;display:flex;flex-direction:column;justify-content:center"><span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:400;font-size:1.25cqw;color:#000000;line-height:normal">Choisir la couleur selon son rôle, pour que tout reste lisible.</span></span></p>
+<div aria-hidden="true" style="position:absolute;left:11.9792cqw;top:282.0833cqw;width:16.4583cqw;height:15.2844cqw;background:#ffffff;border-radius:0.5208cqw;box-shadow:0 0 0.2083cqw 0.1042cqw rgba(0,0,0,0.25)"></div>
+<div aria-hidden="true" style="position:absolute;left:12.9177cqw;top:283.1151cqw;width:14.5812cqw;height:8.5125cqw;background:#d8b0b1"></div>
+<p class="t" style="position:absolute;left:12.9167cqw;top:294.2708cqw;width:5.3125cqw;height:1.25cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:0.8333cqw;color:#000000;line-height:normal">Rose pétale</span></p>
+<p class="t" style="position:absolute;left:22.2297cqw;top:294.2719cqw;width:5.2698cqw;height:1.2255cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:500;font-size:0.8333cqw;color:#000000;line-height:normal">#D8B0B1</span></p>
+<div aria-hidden="true" style="position:absolute;left:30.9896cqw;top:282.0833cqw;width:16.4583cqw;height:15.2844cqw;background:#ffffff;border-radius:0.5208cqw;box-shadow:0 0 0.2083cqw 0.1042cqw rgba(0,0,0,0.25)"></div>
+<div aria-hidden="true" style="position:absolute;left:31.9281cqw;top:283.1151cqw;width:14.5812cqw;height:8.5125cqw;background:#78948a"></div>
+<p class="t" style="position:absolute;left:31.9271cqw;top:294.2708cqw;width:5.3125cqw;height:1.25cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:0.8333cqw;color:#000000;line-height:normal">Eucalyptus</span></p>
+<p class="t" style="position:absolute;left:41.2401cqw;top:294.2719cqw;width:5.2698cqw;height:1.2255cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:500;font-size:0.8333cqw;color:#000000;line-height:normal">#78948A</span></p>
+<div aria-hidden="true" style="position:absolute;left:50.0521cqw;top:282.0833cqw;width:16.4583cqw;height:15.2844cqw;background:#ffffff;border-radius:0.5208cqw;box-shadow:0 0 0.2083cqw 0.1042cqw rgba(0,0,0,0.25)"></div>
+<div aria-hidden="true" style="position:absolute;left:50.9906cqw;top:283.1151cqw;width:14.5812cqw;height:8.5125cqw;background:#ad7157"></div>
+<p class="t" style="position:absolute;left:50.9896cqw;top:294.2708cqw;width:5.3125cqw;height:1.25cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:0.8333cqw;color:#000000;line-height:normal">Terracotta</span></p>
+<p class="t" style="position:absolute;left:60.3026cqw;top:294.2719cqw;width:5.2698cqw;height:1.2255cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:500;font-size:0.8333cqw;color:#000000;line-height:normal">#AD7157</span></p>
+<div aria-hidden="true" style="position:absolute;left:69.1667cqw;top:282.0833cqw;width:16.4583cqw;height:15.2844cqw;background:#ffffff;border-radius:0.5208cqw;box-shadow:0 0 0.2083cqw 0.1042cqw rgba(0,0,0,0.25)"></div>
+<div aria-hidden="true" style="position:absolute;left:70.1052cqw;top:283.1151cqw;width:14.5812cqw;height:8.5125cqw;background:#796474"></div>
+<p class="t" style="position:absolute;left:70.1042cqw;top:294.2708cqw;width:5.3125cqw;height:1.25cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:0.8333cqw;color:#000000;line-height:normal">Prune</span></p>
+<p class="t" style="position:absolute;left:79.4172cqw;top:294.2719cqw;width:5.2698cqw;height:1.2255cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:500;font-size:0.8333cqw;color:#000000;line-height:normal">#796474</span></p>
+<div aria-hidden="true" style="position:absolute;left:11.9792cqw;top:298.6411cqw;width:16.4583cqw;height:15.2844cqw;background:#ffffff;border-radius:0.5208cqw;box-shadow:0 0 0.2083cqw 0.1042cqw rgba(0,0,0,0.25)"></div>
+<div aria-hidden="true" style="position:absolute;left:12.9177cqw;top:299.6729cqw;width:14.5812cqw;height:8.5125cqw;background:#b5a1be"></div>
+<p class="t" style="position:absolute;left:12.9177cqw;top:310.8297cqw;width:4.0422cqw;height:1.2255cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:0.8333cqw;color:#000000;line-height:normal">Lilas</span></p>
+<p class="t" style="position:absolute;left:22.2297cqw;top:310.8297cqw;width:5.2698cqw;height:1.2255cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:500;font-size:0.8333cqw;color:#000000;line-height:normal">#B5A1BE</span></p>
+<div aria-hidden="true" style="position:absolute;left:30.9896cqw;top:298.6411cqw;width:16.4583cqw;height:15.2844cqw;background:#ffffff;border-radius:0.5208cqw;box-shadow:0 0 0.2083cqw 0.1042cqw rgba(0,0,0,0.25)"></div>
+<div aria-hidden="true" style="position:absolute;left:31.9281cqw;top:299.6729cqw;width:14.5812cqw;height:8.5125cqw;background:#e2b18c"></div>
+<p class="t" style="position:absolute;left:31.9281cqw;top:310.8297cqw;width:4.0422cqw;height:1.2255cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:0.8333cqw;color:#000000;line-height:normal">Abricot</span></p>
+<p class="t" style="position:absolute;left:41.2401cqw;top:310.8297cqw;width:5.2698cqw;height:1.2255cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:500;font-size:0.8333cqw;color:#000000;line-height:normal">#E2B18C</span></p>
+<div aria-hidden="true" style="position:absolute;left:50.0521cqw;top:298.6411cqw;width:16.4583cqw;height:15.2844cqw;background:#ffffff;border-radius:0.5208cqw;box-shadow:0 0 0.2083cqw 0.1042cqw rgba(0,0,0,0.25)"></div>
+<div aria-hidden="true" style="position:absolute;left:50.9906cqw;top:299.6729cqw;width:14.5812cqw;height:8.5125cqw;background:#bd974e"></div>
+<p class="t" style="position:absolute;left:50.9896cqw;top:310.8333cqw;width:4.8438cqw;height:1.1979cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:0.8333cqw;color:#000000;line-height:normal">Ocre doux</span></p>
+<p class="t" style="position:absolute;left:60.3026cqw;top:310.8297cqw;width:5.2698cqw;height:1.2255cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:500;font-size:0.8333cqw;color:#000000;line-height:normal">#BD974E</span></p>
+<div aria-hidden="true" style="position:absolute;left:69.1667cqw;top:298.6411cqw;width:16.4583cqw;height:15.2844cqw;background:#ffffff;border-radius:0.5208cqw;box-shadow:0 0 0.2083cqw 0.1042cqw rgba(0,0,0,0.25)"></div>
+<div aria-hidden="true" style="position:absolute;left:70.1052cqw;top:299.6729cqw;width:14.5812cqw;height:8.5125cqw;background:#b6c6ca"></div>
+<p class="t" style="position:absolute;left:70.1042cqw;top:310.8333cqw;width:5.3125cqw;height:1.1979cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:0.8333cqw;color:#000000;line-height:normal">Bleu brume</span></p>
+<p class="t" style="position:absolute;left:79.4172cqw;top:310.8297cqw;width:5.2698cqw;height:1.2255cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:500;font-size:0.8333cqw;color:#000000;line-height:normal">#B6C6CA</span></p>
+<div aria-hidden="true" style="position:absolute;left:11.9792cqw;top:315.2083cqw;width:16.4583cqw;height:15.2844cqw;background:#ffffff;border-radius:0.5208cqw;box-shadow:0 0 0.2083cqw 0.1042cqw rgba(0,0,0,0.25)"></div>
+<div aria-hidden="true" style="position:absolute;left:12.9177cqw;top:316.2401cqw;width:14.5812cqw;height:8.5125cqw;background:#46533e"></div>
+<p class="t" style="position:absolute;left:12.9177cqw;top:327.3969cqw;width:4.0422cqw;height:1.2255cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:0.8333cqw;color:#000000;line-height:normal">Olive</span></p>
+<p class="t" style="position:absolute;left:22.2297cqw;top:327.3969cqw;width:5.2698cqw;height:1.2255cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:500;font-size:0.8333cqw;color:#000000;line-height:normal">#46533E</span></p>
+<div aria-hidden="true" style="position:absolute;left:30.9896cqw;top:315.2083cqw;width:16.4583cqw;height:15.2844cqw;background:#ffffff;border-radius:0.5208cqw;box-shadow:0 0 0.2083cqw 0.1042cqw rgba(0,0,0,0.25)"></div>
+<div aria-hidden="true" style="position:absolute;left:31.9281cqw;top:316.2401cqw;width:14.5812cqw;height:8.5125cqw;background:#e9d697"></div>
+<p class="t" style="position:absolute;left:31.9281cqw;top:327.3969cqw;width:4.0422cqw;height:1.2255cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:0.8333cqw;color:#000000;line-height:normal">Citron</span></p>
+<p class="t" style="position:absolute;left:41.2401cqw;top:327.3969cqw;width:5.2698cqw;height:1.2255cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:500;font-size:0.8333cqw;color:#000000;line-height:normal">#E9D697</span></p>
+<div aria-hidden="true" style="position:absolute;left:50.0521cqw;top:315.2083cqw;width:16.4583cqw;height:15.2844cqw;background:#ffffff;border-radius:0.5208cqw;box-shadow:0 0 0.2083cqw 0.1042cqw rgba(0,0,0,0.25)"></div>
+<div aria-hidden="true" style="position:absolute;left:50.9906cqw;top:316.2401cqw;width:14.5812cqw;height:8.5125cqw;background:#514237"></div>
+<p class="t" style="position:absolute;left:50.9906cqw;top:327.3969cqw;width:4.0422cqw;height:1.2255cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:0.8333cqw;color:#000000;line-height:normal">Cacao</span></p>
+<p class="t" style="position:absolute;left:60.3026cqw;top:327.3969cqw;width:5.2698cqw;height:1.2255cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:500;font-size:0.8333cqw;color:#000000;line-height:normal">#514237</span></p>
+<div aria-hidden="true" style="position:absolute;left:69.1667cqw;top:315.2083cqw;width:16.4583cqw;height:15.2844cqw;background:#ffffff;border-radius:0.5208cqw;box-shadow:0 0 0.2083cqw 0.1042cqw rgba(0,0,0,0.25)"></div>
+<div aria-hidden="true" style="position:absolute;left:70.1052cqw;top:316.2401cqw;width:14.5812cqw;height:8.5125cqw;background:#3d4340"></div>
+<p class="t" style="position:absolute;left:70.1052cqw;top:327.3969cqw;width:4.0422cqw;height:1.2255cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:0.8333cqw;color:#000000;line-height:normal">Charbon</span></p>
+<p class="t" style="position:absolute;left:79.4172cqw;top:327.3969cqw;width:5.2698cqw;height:1.2255cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:500;font-size:0.8333cqw;color:#000000;line-height:normal">#3D4340</span></p>
+<h3 class="t" style="position:absolute;left:11.9271cqw;top:277.5cqw;width:19.0104cqw;height:2.2917cqw;white-space:pre-wrap;text-align:left;display:flex;flex-direction:column;justify-content:center"><span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:1.875cqw;color:#000000;line-height:normal">Printemps</span></span></h3>
+<h3 class="t" style="position:absolute;left:30.9375cqw;top:277.5cqw;width:19.0104cqw;height:2.2917cqw;white-space:pre-wrap;text-align:left;display:flex;flex-direction:column;justify-content:center"><span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:1.875cqw;color:#000000;line-height:normal">Été</span></span></h3>
+<h3 class="t" style="position:absolute;left:50.0cqw;top:277.5cqw;width:19.0104cqw;height:2.2917cqw;white-space:pre-wrap;text-align:left;display:flex;flex-direction:column;justify-content:center"><span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:1.875cqw;color:#000000;line-height:normal">Automne</span></span></h3>
+<h3 class="t" style="position:absolute;left:69.1146cqw;top:277.5cqw;width:19.0104cqw;height:2.2917cqw;white-space:pre-wrap;text-align:left;display:flex;flex-direction:column;justify-content:center"><span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:1.875cqw;color:#000000;line-height:normal">Hiver</span></span></h3>
+<h2 class="t" style="position:absolute;left:6.1458cqw;top:337.8125cqw;width:63.4375cqw;height:21.5104cqw;white-space:pre-wrap;text-align:left;display:flex;flex-direction:column;justify-content:center"><span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:5.0cqw;color:#000000;line-height:normal">Utilisation des couleurs</span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:5.0cqw;color:#6c805f;line-height:normal">.</span></span></h2>
+<div aria-hidden="true" style="position:absolute;left:3.9583cqw;top:362.2917cqw;width:16.4583cqw;height:15.2844cqw;background:#ffffff;border-radius:0.5208cqw;box-shadow:0 0 0.2083cqw 0.1042cqw rgba(0,0,0,0.25)"></div>
+<div aria-hidden="true" style="position:absolute;left:4.8969cqw;top:363.3234cqw;width:14.5812cqw;height:8.5125cqw;background:#6c805f"></div>
+<p class="t" style="position:absolute;left:4.8958cqw;top:374.4844cqw;width:6.1979cqw;height:1.8505cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:0.8333cqw;color:#000000;line-height:normal">Sauge</span></p>
+<p class="t" style="position:absolute;left:14.2089cqw;top:374.4802cqw;width:5.2698cqw;height:1.2255cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:500;font-size:0.8333cqw;color:#000000;line-height:normal">#6C805F</span></p>
+<p class="t" style="position:absolute;left:4.0104cqw;top:378.5417cqw;width:15.4688cqw;height:0.9896cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:0.8333cqw;color:#000000;line-height:normal">Usage permis : </span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:400;font-size:0.8333cqw;color:#000000;line-height:normal">Titres, logo, motifs</span></p>
+<p class="t" style="position:absolute;left:22.8646cqw;top:378.5417cqw;width:15.4688cqw;height:0.9896cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:0.8333cqw;color:#000000;line-height:normal">Usage permis : </span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:400;font-size:0.8333cqw;color:#000000;line-height:normal">Titres, logo, motifs</span></p>
+<p class="t" style="position:absolute;left:41.7708cqw;top:378.5417cqw;width:16.3021cqw;height:2.0312cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:0.8333cqw;color:#000000;line-height:normal">Usage permis : </span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:400;font-size:0.8333cqw;color:#000000;line-height:normal"> Titres, Logo, motifs, éléments décoratifs, grand texte seulement</span></p>
+<p class="t" style="position:absolute;left:60.6771cqw;top:378.5417cqw;width:16.3021cqw;height:3.0729cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:0.8333cqw;color:#000000;line-height:normal">Usage permis : </span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:400;font-size:0.8333cqw;color:#000000;line-height:normal"> Titres, Logo, motifs, éléments décoratifs, grand texte seulement</span></p>
+<p class="t" style="position:absolute;left:79.5833cqw;top:378.5417cqw;width:16.3021cqw;height:3.0729cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:0.8333cqw;color:#000000;line-height:normal">Usage permis : </span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:400;font-size:0.8333cqw;color:#000000;line-height:normal"> Titres, Logo, motifs, texte courant</span></p>
+<div aria-hidden="true" style="position:absolute;left:22.8646cqw;top:362.2917cqw;width:16.4583cqw;height:15.2844cqw;background:#ffffff;border-radius:0.5208cqw;box-shadow:0 0 0.2083cqw 0.1042cqw rgba(0,0,0,0.25)"></div>
+<div aria-hidden="true" style="position:absolute;left:23.8031cqw;top:363.3234cqw;width:14.5812cqw;height:8.5125cqw;background:#b5664a"></div>
+<p class="t" style="position:absolute;left:23.8021cqw;top:374.4844cqw;width:4.0625cqw;height:1.8505cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:0.8333cqw;color:#000000;line-height:normal">Orange
+argile</span></p>
+<p class="t" style="position:absolute;left:33.1151cqw;top:374.4802cqw;width:5.2698cqw;height:1.2255cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:500;font-size:0.8333cqw;color:#000000;line-height:normal">#B5664A</span></p>
+<div aria-hidden="true" style="position:absolute;left:41.7708cqw;top:362.2917cqw;width:16.4583cqw;height:15.2844cqw;background:#ffffff;border-radius:0.5208cqw;box-shadow:0 0 0.2083cqw 0.1042cqw rgba(0,0,0,0.25)"></div>
+<div aria-hidden="true" style="position:absolute;left:42.7094cqw;top:363.3234cqw;width:14.5812cqw;height:8.5125cqw;background:#b5707a"></div>
+<p class="t" style="position:absolute;left:42.7083cqw;top:374.4844cqw;width:6.1979cqw;height:1.8505cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:0.8333cqw;color:#000000;line-height:normal">Rose 
+poussiéreux</span></p>
+<p class="t" style="position:absolute;left:52.0214cqw;top:374.4802cqw;width:5.2698cqw;height:1.2255cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:500;font-size:0.8333cqw;color:#000000;line-height:normal">#B5707A</span></p>
+<div aria-hidden="true" style="position:absolute;left:60.6771cqw;top:362.2917cqw;width:16.4583cqw;height:15.2844cqw;background:#ffffff;border-radius:0.5208cqw;box-shadow:0 0 0.2083cqw 0.1042cqw rgba(0,0,0,0.25)"></div>
+<div aria-hidden="true" style="position:absolute;left:61.6156cqw;top:363.3234cqw;width:14.5812cqw;height:8.5125cqw;background:#7a6a8f"></div>
+<p class="t" style="position:absolute;left:61.6156cqw;top:374.4802cqw;width:4.0422cqw;height:1.2255cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:0.8333cqw;color:#000000;line-height:normal">Lavande</span></p>
+<p class="t" style="position:absolute;left:70.9276cqw;top:374.4802cqw;width:5.2698cqw;height:1.2255cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:500;font-size:0.8333cqw;color:#000000;line-height:normal">#7A6A8F</span></p>
+<div aria-hidden="true" style="position:absolute;left:79.5833cqw;top:362.2917cqw;width:16.4583cqw;height:15.2844cqw;background:#ffffff;border-radius:0.5208cqw;box-shadow:0 0 0.2083cqw 0.1042cqw rgba(0,0,0,0.25)"></div>
+<div aria-hidden="true" style="position:absolute;left:80.5219cqw;top:363.3234cqw;width:14.5812cqw;height:8.5125cqw;background:#304b3a"></div>
+<p class="t" style="position:absolute;left:80.5219cqw;top:374.4802cqw;width:4.0422cqw;height:1.2255cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:0.8333cqw;color:#000000;line-height:normal">Forêt</span></p>
+<p class="t" style="position:absolute;left:89.8339cqw;top:374.4802cqw;width:5.2698cqw;height:1.2255cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:500;font-size:0.8333cqw;color:#000000;line-height:normal">#304B3A</span></p>
 </section>
+<section id="typographies" class="s" aria-label="Typographies" style="height:227.5521cqw">
+<div aria-hidden="true" style="position:absolute;left:0;top:57.0312cqw;width:100.0cqw;height:56.9792cqw;background:#d9d9d9"></div>
+<img src="img/typo-organic.jpg" alt="" width="925" height="1100" loading="lazy" decoding="async" style="position:absolute;left:50.5208cqw;top:55.8333cqw;width:51.25cqw;height:58.6979cqw;object-fit:cover">
+<img src="img/typographies.jpg" alt="" width="1920" height="1094" loading="lazy" decoding="async" style="position:absolute;left:0;top:0;width:100.0cqw;height:56.9792cqw;object-fit:cover">
+<h2 class="t" style="position:absolute;left:8.125cqw;top:21.9792cqw;width:83.75cqw;height:13.0729cqw;white-space:pre-wrap;text-align:center;display:flex;flex-direction:column;justify-content:center"><span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:5.0cqw;color:#ffffff;line-height:normal">Typographies</span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:5.0cqw;color:#6c805f;line-height:normal">.</span></span></h2>
+<h2 class="t" style="position:absolute;left:51.5625cqw;top:73.1771cqw;width:47.3958cqw;height:24.6875cqw;white-space:pre-wrap;text-align:center;display:flex;flex-direction:column;justify-content:center"><span><span style="font-family:Organic Grain;font-weight:400;font-size:7.2917cqw;color:#ffffff;line-height:normal;font-style:italic">Organic grain</span></span></h2>
+<h2 class="t" style="position:absolute;left:6.0938cqw;top:74.5312cqw;width:46.25cqw;height:10.0cqw;white-space:pre-wrap;text-align:left;display:flex;flex-direction:column;justify-content:center"><span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:5.0cqw;color:#000000;line-height:normal">Notre typographie</span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:5.0cqw;color:#6c805f;line-height:normal">.</span></span></h2>
+<p class="t" style="position:absolute;left:6.0938cqw;top:90.5208cqw;width:37.7604cqw;height:5.9896cqw;white-space:pre-wrap;text-align:left;display:flex;flex-direction:column;justify-content:center"><span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:1.25cqw;color:#000000;line-height:normal">Organic Grain : </span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:400;font-size:1.25cqw;color:#000000;line-height:normal">ses formes arrondies et irrégulières rappellent le fait main et la texture du savon. 
 
-<section class="persona">
-  <img src="assets/img/persona.jpg" alt="Camille, persona de Flore">
-  <div class="persona__texte">
-    <h2 class="titre">Persona</h2>
-    <dl>
-      <dt>Prénom</dt><dd>Camille</dd>
-      <dt>Âge</dt><dd>32 ans</dd>
-      <dt>Occupation</dt><dd>Communication</dd>
-      <dt>Statut</dt><dd>Célibataire</dd>
-      <dt>Emplacement</dt><dd>Vancouver, BC, CA</dd>
-      <dt>À propos</dt><dd>Elle fait son marché le samedi et entretient ses plantes. Elle a la peau sensible et cherche des produits simples dont elle comprend les ingrédients. Elle aime offrir des cadeaux faits localement. Ce qui la convainc : un emballage beau, naturel et sans plastique, et une marque qui raconte l’origine de ses produits.</dd>
-    </dl>
-  </div>
+Utilisée pour le logo (Italic) et les titres (Regular).</span></span></p>
+<div aria-hidden="true" style="position:absolute;left:0;top:114.0104cqw;width:100.0cqw;height:56.9792cqw;background:#d9d9d9"></div>
+<div aria-hidden="true" style="position:absolute;left:0;top:170.5729cqw;width:100.0cqw;height:56.9792cqw;background:#d9d9d9"></div>
+<img src="img/typo-montserrat.jpg" alt="" width="970" height="1094" loading="lazy" decoding="async" style="position:absolute;left:0;top:114.0104cqw;width:50.5208cqw;height:56.9792cqw;object-fit:cover">
+<h2 class="t" style="position:absolute;left:1.5625cqw;top:130.1562cqw;width:47.3958cqw;height:24.6875cqw;white-space:pre-wrap;text-align:center;display:flex;flex-direction:column;justify-content:center"><span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:400;font-size:7.2917cqw;color:#ffffff;line-height:normal">Montserrat Alternates</span></span></h2>
+<p class="t" style="position:absolute;left:58.5938cqw;top:128.0208cqw;width:36.9792cqw;height:29.0104cqw;white-space:pre-wrap;text-align:left;display:flex;flex-direction:column;justify-content:center"><span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:1.25cqw;color:#000000;line-height:normal">Montserrat Alternates :</span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:400;font-size:1.25cqw;color:#000000;line-height:normal"> une sans-serif géométrique 
+et lisible, dont les alternates apportent une touche unique. 
+Elle équilibre le caractère organique d’Organic Grain.</span></span></p>
+<h2 class="t" style="position:absolute;left:6.0938cqw;top:187.7083cqw;width:37.7604cqw;height:23.5417cqw;white-space:pre-wrap;text-align:left;display:flex;flex-direction:column;justify-content:center"><span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:5.0cqw;color:#000000;line-height:normal">Aperçu de la typographie de Flore</span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:5.0cqw;color:#6c805f;line-height:normal">.</span></span></h2>
+<h3 class="t" style="position:absolute;left:58.5938cqw;top:180.6771cqw;width:33.9583cqw;height:39.0625cqw;white-space:pre-wrap;text-align:left;display:flex;flex-direction:column;justify-content:center"><span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:1.875cqw;color:#000000;line-height:normal">Logo
+</span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:400;font-size:1.25cqw;color:#000000;line-height:normal">Organic grain Italic 
+</span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:1.25cqw;color:#000000;line-height:normal">
+</span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:1.875cqw;color:#000000;line-height:normal">Header
+</span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:400;font-size:1.25cqw;color:#000000;line-height:normal">Organic grain regular
+</span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:1.25cqw;color:#000000;line-height:normal">
+</span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:1.875cqw;color:#000000;line-height:normal">Sub-header
+</span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:400;font-size:1.25cqw;color:#000000;line-height:normal">Montserrat Alternates semi bold
+</span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:1.25cqw;color:#000000;line-height:normal">
+</span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:1.875cqw;color:#000000;line-height:normal">Texte
+</span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:400;font-size:1.25cqw;color:#000000;line-height:normal">Montserrat Alternates regular</span></span></h3>
 </section>
+<section id="elements" class="s" aria-label="Éléments graphiques" style="height:113.2292cqw">
+<img src="img/elements-graphiques.jpg" alt="" width="1920" height="1094" loading="lazy" decoding="async" style="position:absolute;left:0;top:0;width:100.0cqw;height:56.9792cqw;object-fit:cover">
+<h2 class="t" style="position:absolute;left:8.125cqw;top:21.9792cqw;width:83.75cqw;height:13.0729cqw;white-space:pre-wrap;text-align:center;display:flex;flex-direction:column;justify-content:center"><span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:5.0cqw;color:#ffffff;line-height:normal">Éléments graphiques</span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:5.0cqw;color:#6c805f;line-height:normal">.</span></span></h2>
+<div aria-hidden="true" style="position:absolute;left:0;top:56.9792cqw;width:100.0cqw;height:56.25cqw;background:#d9d9d9"></div>
+<h2 class="t" style="position:absolute;left:6.0938cqw;top:86.1458cqw;width:43.3854cqw;height:8.6943cqw;white-space:pre-wrap;text-align:left;display:flex;flex-direction:column;justify-content:center"><span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:5.0cqw;color:#000000;line-height:normal">Motifs</span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:5.0cqw;color:#6c805f;line-height:normal">.</span></span></h2>
+<p class="t" style="position:absolute;left:6.0938cqw;top:95.9375cqw;width:37.7604cqw;height:7.5cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:400;font-size:1.25cqw;color:#000000;line-height:normal">Le motif de Flore est composé du bouton floral du pictogramme, répété en diagonale. Il habille l’emballage et identifie le parfum grâce à sa couleur. Le motif s’utilise toujours en une seule couleur sur fond crème.
 
-<section class="quote-band" style="background-image:url('assets/img/implications.jpg')">
-  <div>
-    <h3>Ce que cela implique pour le design</h3>
-    <p class="glass">Couleurs douces et naturelles, papier kraft et sans plastique, dessin fait à la main, ton chaleureux. Tout doit rassurer (naturel, transparent) et donner envie d’offrir.</p>
-  </div>
+</span></p>
+<img src="img/motif.jpg" alt="Motif de Flore" width="1920" height="461" loading="lazy" decoding="async" style="position:absolute;left:0;top:56.9792cqw;width:100.0cqw;height:24.0104cqw">
+<h3 class="t" style="position:absolute;left:50.5208cqw;top:95.9375cqw;width:37.7604cqw;height:9.8438cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:1.875cqw;color:#000000;line-height:normal">Règles d’utilisation du motif
+</span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:400;font-size:1.25cqw;color:#000000;line-height:normal">
+Utiliser une seule couleur par parfum.
+Toujours placer le motif sur un fond crème.
+Ne jamais placer le motif derrière le texte courant.
+</span></h3>
 </section>
-
-<section class="concept">
-  <div class="concept__texte">
-    <h2 class="titre">Concept</h2>
-    <p class="lead">L’identité est née d’un croquis fait à la main au micron. La fleur stylisée rappelle la cueillette des plantes, et chaque couleur évoque un parfum de savon. Le système évolue au fil des saisons, comme la nature.</p>
-    <img src="assets/img/croquis.jpg" alt="Croquis original de la fleur">
-  </div>
-  <img src="assets/img/concept.jpg" alt="Savons et plantes séchées">
+<section id="photographie" class="s" aria-label="Photographie" style="height:180.8333cqw">
+<img src="img/photographie.jpg" alt="" width="1920" height="1094" loading="lazy" decoding="async" style="position:absolute;left:0;top:0;width:100.0cqw;height:56.9792cqw;object-fit:cover">
+<h2 class="t" style="position:absolute;left:8.125cqw;top:21.9792cqw;width:83.75cqw;height:13.0729cqw;white-space:pre-wrap;text-align:center;display:flex;flex-direction:column;justify-content:center"><span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:5.0cqw;color:#ffffff;line-height:normal">Photographie</span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:5.0cqw;color:#6c805f;line-height:normal">.</span></span></h2>
+<div aria-hidden="true" style="position:absolute;left:0;top:56.9792cqw;width:100.0cqw;height:61.9792cqw;background:#d9d9d9"></div>
+<div aria-hidden="true" style="position:absolute;left:0;top:118.8542cqw;width:100.0cqw;height:61.9792cqw;background:#d9d9d9"></div>
+<p class="t" style="position:absolute;left:6.0938cqw;top:83.2812cqw;width:29.9479cqw;height:7.0312cqw;white-space:pre-wrap;text-align:left;display:flex;flex-direction:column;justify-content:center"><span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:400;font-size:1.25cqw;color:#000000;line-height:normal">La photographie de Flore est douce, naturelle et sensorielle : lumière du jour, matières brutes et gestes simples.</span></span></p>
+<h2 class="t" style="position:absolute;left:6.0938cqw;top:74.375cqw;width:42.7083cqw;height:7.5cqw;white-space:pre-wrap;text-align:left;display:flex;flex-direction:column;justify-content:center"><span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:5.0cqw;color:#000000;line-height:normal">Photographie</span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:5.0cqw;color:#6c805f;line-height:normal">.</span></span></h2>
+<h3 class="t" style="position:absolute;left:6.0938cqw;top:92.3958cqw;width:24.6875cqw;height:2.2917cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:600;font-size:1.875cqw;color:#000000;line-height:normal">4 types d’images</span></h3>
+<p class="t" style="position:absolute;left:6.0938cqw;top:95.3125cqw;width:26.6667cqw;height:3.125cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:400;font-size:1.25cqw;color:#000000;line-height:normal">Produits, Ingrédients, Gestes, Ambiances.</span></p>
+<img src="svg/4d88e0ec2a.svg" alt="" aria-hidden="true" width="445" height="493" loading="lazy" decoding="async" style="position:absolute;left:50.5208cqw;top:63.6979cqw;width:23.1771cqw;height:25.6771cqw">
+<img src="img/photo-produit.jpg" alt="Savons emballés" width="445" height="369" loading="lazy" decoding="async" style="position:absolute;left:50.5208cqw;top:63.6979cqw;width:23.1771cqw;height:19.2188cqw;object-fit:cover">
+<h3 class="t" style="position:absolute;left:52.0312cqw;top:83.6458cqw;width:12.5cqw;height:2.2917cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:600;font-size:1.875cqw;color:#000000;line-height:normal">Produit</span></h3>
+<p class="t" style="position:absolute;left:52.0312cqw;top:86.1979cqw;width:13.5937cqw;height:2.7083cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:400;font-size:1.0417cqw;color:#000000;line-height:normal">Savons, emballages</span></p>
+<img src="svg/4d88e0ec2a.svg" alt="" aria-hidden="true" width="445" height="493" loading="lazy" decoding="async" style="position:absolute;left:50.5208cqw;top:90.1562cqw;width:23.1771cqw;height:25.6771cqw">
+<img src="img/photo-gestes.jpg" alt="Mains savonneuses" width="445" height="369" loading="lazy" decoding="async" style="position:absolute;left:50.5208cqw;top:90.1562cqw;width:23.1771cqw;height:19.2188cqw;object-fit:cover">
+<h3 class="t" style="position:absolute;left:52.0312cqw;top:110.1042cqw;width:12.5cqw;height:2.2917cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:600;font-size:1.875cqw;color:#000000;line-height:normal">Gestes</span></h3>
+<p class="t" style="position:absolute;left:52.0312cqw;top:113.0208cqw;width:14.6354cqw;height:2.1875cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:400;font-size:1.0417cqw;color:#000000;line-height:normal">Mains, lavages, corps</span></p>
+<img src="svg/4d88e0ec2a.svg" alt="" aria-hidden="true" width="445" height="493" loading="lazy" decoding="async" style="position:absolute;left:74.7396cqw;top:90.1562cqw;width:23.1771cqw;height:25.6771cqw">
+<img src="img/photo-ambiances.jpg" alt="Salle de bain lumineuse" width="445" height="369" loading="lazy" decoding="async" style="position:absolute;left:74.7396cqw;top:90.1562cqw;width:23.1771cqw;height:19.2188cqw;object-fit:cover">
+<h3 class="t" style="position:absolute;left:76.25cqw;top:110.1042cqw;width:12.5cqw;height:2.2917cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:600;font-size:1.875cqw;color:#000000;line-height:normal">Ambiances</span></h3>
+<p class="t" style="position:absolute;left:76.25cqw;top:113.0208cqw;width:15.1042cqw;height:1.4583cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:400;font-size:1.0417cqw;color:#000000;line-height:normal">Salles de bains, lin, lumières</span></p>
+<div aria-hidden="true" style="position:absolute;left:74.7396cqw;top:63.6979cqw;width:23.1771cqw;height:25.6771cqw;background:#ffffff;border-radius:0.5208cqw"></div>
+<img src="img/photo-ingredients.jpg" alt="Agrumes et cannelle séchés" width="445" height="369" loading="lazy" decoding="async" style="position:absolute;left:74.7396cqw;top:63.6979cqw;width:23.1771cqw;height:19.2188cqw;object-fit:cover">
+<h3 class="t" style="position:absolute;left:76.25cqw;top:83.5651cqw;width:12.5cqw;height:2.2823cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:600;font-size:1.875cqw;color:#000000;line-height:normal">Ingrédients</span></h3>
+<p class="t" style="position:absolute;left:76.25cqw;top:85.9375cqw;width:15.6771cqw;height:2.9688cqw;white-space:pre-wrap;text-align:left;display:flex;flex-direction:column;justify-content:center"><span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:400;font-size:1.0417cqw;color:#000000;line-height:normal">Plantes séchées, pétales, fruits séchées</span></span></p>
+<h2 class="t" style="position:absolute;left:6.0938cqw;top:128.2292cqw;width:42.8646cqw;height:7.5cqw;white-space:pre-wrap;text-align:left;display:flex;flex-direction:column;justify-content:center"><span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:5.0cqw;color:#000000;line-height:normal">Règles photo</span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:5.0cqw;color:#6c805f;line-height:normal">.</span></span></h2>
+<h3 class="t" style="position:absolute;left:6.0938cqw;top:140.5208cqw;width:33.6979cqw;height:2.2917cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:1.875cqw;color:#000000;line-height:normal">Lumière</span></h3>
+<h3 class="t" style="position:absolute;left:33.4375cqw;top:140.5208cqw;width:33.4375cqw;height:2.2917cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:1.875cqw;color:#000000;line-height:normal">Couleurs</span></h3>
+<h3 class="t" style="position:absolute;left:33.4375cqw;top:149.8438cqw;width:33.4375cqw;height:2.2917cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:1.875cqw;color:#000000;line-height:normal">Cadrage</span></h3>
+<h3 class="t" style="position:absolute;left:33.3333cqw;top:157.8646cqw;width:33.4375cqw;height:2.2917cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:1.875cqw;color:#000000;line-height:normal">Retouche</span></h3>
+<h3 class="t" style="position:absolute;left:6.0938cqw;top:149.7917cqw;width:33.6979cqw;height:2.2917cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:1.875cqw;color:#000000;line-height:normal">Fonds</span></h3>
+<h3 class="t" style="position:absolute;left:6.0938cqw;top:157.8125cqw;width:33.6979cqw;height:2.2917cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:1.875cqw;color:#000000;line-height:normal">Qualité</span></h3>
+<p class="t" style="position:absolute;left:6.0938cqw;top:143.6458cqw;width:20.2083cqw;height:2.9688cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:400;font-size:1.25cqw;color:#000000;line-height:normal">Lumière du jour seulement, ombres douves, pas de flash</span></p>
+<p class="t" style="position:absolute;left:33.4375cqw;top:143.6458cqw;width:20.0521cqw;height:2.9688cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:400;font-size:1.25cqw;color:#000000;line-height:normal">Tons chauds et doux, en accord avec la palette. </span></p>
+<p class="t" style="position:absolute;left:33.4375cqw;top:152.9688cqw;width:20.0521cqw;height:2.9688cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:400;font-size:1.25cqw;color:#000000;line-height:normal">Gros plans, arrière-plan flou, 
+1/3 de l’image laissé libre</span></p>
+<p class="t" style="position:absolute;left:33.3333cqw;top:160.9896cqw;width:20.0521cqw;height:2.9688cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:400;font-size:1.25cqw;color:#000000;line-height:normal">Légère : chaleur et contraste. Pas de filtre.</span></p>
+<p class="t" style="position:absolute;left:6.0938cqw;top:152.9167cqw;width:19.1667cqw;height:2.9688cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:400;font-size:1.25cqw;color:#000000;line-height:normal">Lin, bois, pierre, kraft. 
+Jamais de plastiques.</span></p>
+<p class="t" style="position:absolute;left:6.0938cqw;top:160.9375cqw;width:28.2813cqw;height:2.9688cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:400;font-size:1.25cqw;color:#000000;line-height:normal">300 dpi pour l’imprimé, 
+2000 px de large pour le web</span></p>
+<div aria-hidden="true" style="position:absolute;left:58.5938cqw;top:148.1771cqw;width:39.3229cqw;height:30.0521cqw;background:#ffffff;border-radius:0.5208cqw;box-shadow:0 0 0.1562cqw 0.0521cqw rgba(0,0,0,0.25)"></div>
+<div aria-hidden="true" style="position:absolute;left:58.5938cqw;top:123.5417cqw;width:39.3229cqw;height:23.3854cqw;background:#ffffff;border-radius:0.5208cqw;box-shadow:0 0 0.1562cqw 0.0521cqw rgba(0,0,0,0.25)"></div>
+<div aria-hidden="true" style="position:absolute;left:61.3021cqw;top:132.9167cqw;width:8.9062cqw;height:8.9062cqw;border:0.1042cqw solid #6c805f"></div>
+<div aria-hidden="true" style="position:absolute;left:73.1771cqw;top:129.7917cqw;width:8.0729cqw;height:12.0833cqw;border:0.1042cqw solid #6c805f"></div>
+<div aria-hidden="true" style="position:absolute;left:84.2188cqw;top:135.3646cqw;width:11.0417cqw;height:6.5104cqw;border:0.1042cqw solid #6c805f"></div>
+<p class="t" style="position:absolute;left:61.3021cqw;top:142.1354cqw;width:8.9062cqw;height:1.7708cqw;white-space:pre-wrap;text-align:center"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:600;font-size:1.0417cqw;color:#000000;line-height:normal">1 : 1</span></p>
+<p class="t" style="position:absolute;left:73.1771cqw;top:142.1354cqw;width:8.0729cqw;height:1.7708cqw;white-space:pre-wrap;text-align:center"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:600;font-size:1.0417cqw;color:#000000;line-height:normal">4 : 5</span></p>
+<p class="t" style="position:absolute;left:84.2188cqw;top:142.1354cqw;width:11.0417cqw;height:1.7708cqw;white-space:pre-wrap;text-align:center"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:600;font-size:1.0417cqw;color:#000000;line-height:normal">16 : 9</span></p>
+<p class="t" style="position:absolute;left:61.3021cqw;top:143.8542cqw;width:8.9062cqw;height:1.7708cqw;white-space:pre-wrap;text-align:center"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:600;font-size:1.0417cqw;color:#000000;line-height:normal">Instagram</span></p>
+<p class="t" style="position:absolute;left:73.1771cqw;top:143.8542cqw;width:8.0729cqw;height:1.7708cqw;white-space:pre-wrap;text-align:center"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:600;font-size:1.0417cqw;color:#000000;line-height:normal">Publication</span></p>
+<p class="t" style="position:absolute;left:84.2188cqw;top:143.8542cqw;width:11.0417cqw;height:1.7708cqw;white-space:pre-wrap;text-align:center"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:600;font-size:1.0417cqw;color:#000000;line-height:normal">Bannière web</span></p>
+<h3 class="t" style="position:absolute;left:61.3021cqw;top:125.0cqw;width:8.9062cqw;height:4.0625cqw;white-space:pre-wrap;text-align:left;display:flex;flex-direction:column;justify-content:center"><span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:1.875cqw;color:#000000;line-height:normal">Formats</span></span></h3>
+<h3 class="t" style="position:absolute;left:61.3021cqw;top:149.3229cqw;width:14.9479cqw;height:4.0625cqw;white-space:pre-wrap;text-align:left;display:flex;flex-direction:column;justify-content:center"><span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:1.875cqw;color:#000000;line-height:normal">Logo sur photo</span></span></h3>
+<img src="img/logo-sur-photo.jpg" alt="" width="652" height="345" loading="lazy" decoding="async" style="position:absolute;left:61.3021cqw;top:154.2188cqw;width:33.9583cqw;height:17.9688cqw;object-fit:cover">
+<img src="svg/7c522574d7.svg" alt="Logo Flore en crème" width="451" height="216" loading="lazy" decoding="async" style="position:absolute;left:66.5625cqw;top:157.6562cqw;width:23.4896cqw;height:11.25cqw">
+<p class="t" style="position:absolute;left:61.3021cqw;top:173.0208cqw;width:23.4375cqw;height:4.3229cqw;white-space:pre-wrap;text-align:left;display:flex;flex-direction:column;justify-content:center"><span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:600;font-size:1.0417cqw;color:#000000;line-height:normal">Version crème, sur une zone calme.
+Voile noire de 20% à 30%.</span></span></p>
 </section>
-
-<!-- ============ Logo ============ -->
-<section class="band" id="logo" style="background-image:url('assets/img/logo-div.jpg')">
-  <h2><span class="band__num">01</span>Logo &amp; variantes</h2>
+<section id="dos-donts" class="s" aria-label="Do’s et dont’s" style="height:190.1042cqw">
+<img src="img/dos-donts.jpg" alt="" width="1920" height="1094" loading="lazy" decoding="async" style="position:absolute;left:0;top:0;width:100.0cqw;height:56.9792cqw;object-fit:cover">
+<h2 class="t" style="position:absolute;left:8.125cqw;top:21.9792cqw;width:83.75cqw;height:13.0729cqw;white-space:pre-wrap;text-align:center;display:flex;flex-direction:column;justify-content:center"><span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:5.0cqw;color:#ffffff;line-height:normal">Do’s &amp; dont’s</span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:5.0cqw;color:#6c805f;line-height:normal">.</span></span></h2>
+<div aria-hidden="true" style="position:absolute;left:0.1562cqw;top:56.9792cqw;width:100.0cqw;height:56.9792cqw;background:#d9d9d9"></div>
+<div aria-hidden="true" style="position:absolute;left:0.1562cqw;top:112.7083cqw;width:100.0cqw;height:77.3958cqw;background:#d9d9d9"></div>
+<h2 class="t" style="position:absolute;left:6.0938cqw;top:63.4896cqw;width:42.8646cqw;height:7.5cqw;white-space:pre-wrap;text-align:left;display:flex;flex-direction:column;justify-content:center"><span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:5.0cqw;color:#000000;line-height:normal">Do’s</span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:5.0cqw;color:#6c805f;line-height:normal">.</span></span></h2>
+<img src="svg/bfe7e93e75.svg" alt="" aria-hidden="true" width="446" height="494" loading="lazy" decoding="async" style="position:absolute;left:2.0833cqw;top:77.5cqw;width:23.2292cqw;height:25.7292cqw">
+<p class="t" style="position:absolute;left:3.5937cqw;top:98.4896cqw;width:18.125cqw;height:1.8229cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:600;font-size:1.25cqw;color:#000000;line-height:normal">Utiliser les fichiers officiels</span></p>
+<img src="svg/f7d040b712.svg" alt="" aria-hidden="true" width="433" height="272" loading="lazy" decoding="async" style="position:absolute;left:2.3958cqw;top:80.0521cqw;width:22.5521cqw;height:14.1667cqw">
+<img src="svg/bfe7e93e75.svg" alt="" aria-hidden="true" width="446" height="494" loading="lazy" decoding="async" style="position:absolute;left:74.7396cqw;top:158.2292cqw;width:23.2292cqw;height:25.7292cqw">
+<p class="t" style="position:absolute;left:76.25cqw;top:179.2188cqw;width:18.125cqw;height:1.8229cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:600;font-size:1.25cqw;color:#000000;line-height:normal">Faire pivoter le logo.</span></p>
+<img src="svg/c3e4eebd74.svg" alt="" aria-hidden="true" width="433" height="272" loading="lazy" decoding="async" style="position:absolute;left:75.0521cqw;top:160.7812cqw;width:22.5521cqw;height:14.1667cqw">
+<img src="svg/bfe7e93e75.svg" alt="" aria-hidden="true" width="446" height="494" loading="lazy" decoding="async" style="position:absolute;left:50.5208cqw;top:158.2292cqw;width:23.2292cqw;height:25.7292cqw">
+<p class="t" style="position:absolute;left:52.0312cqw;top:179.2188cqw;width:18.125cqw;height:2.9688cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:600;font-size:1.25cqw;color:#000000;line-height:normal">Rétrécir ou agrandir la fleur.</span></p>
+<img src="svg/38035f34d4.svg" alt="" aria-hidden="true" width="433" height="272" loading="lazy" decoding="async" style="position:absolute;left:50.8333cqw;top:160.7812cqw;width:22.5521cqw;height:14.1667cqw">
+<img src="svg/bfe7e93e75.svg" alt="" aria-hidden="true" width="446" height="494" loading="lazy" decoding="async" style="position:absolute;left:26.3021cqw;top:158.2292cqw;width:23.2292cqw;height:25.7292cqw">
+<p class="t" style="position:absolute;left:27.8125cqw;top:179.2188cqw;width:18.125cqw;height:1.8229cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:600;font-size:1.25cqw;color:#000000;line-height:normal">Ajouter un dégrader.</span></p>
+<img src="svg/30edbfc89f.svg" alt="" aria-hidden="true" width="433" height="272" loading="lazy" decoding="async" style="position:absolute;left:26.6146cqw;top:160.7812cqw;width:22.5521cqw;height:14.1667cqw">
+<img src="svg/bfe7e93e75.svg" alt="" aria-hidden="true" width="446" height="494" loading="lazy" decoding="async" style="position:absolute;left:2.0833cqw;top:158.2292cqw;width:23.2292cqw;height:25.7292cqw">
+<p class="t" style="position:absolute;left:3.5937cqw;top:179.2188cqw;width:18.125cqw;height:1.8229cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:600;font-size:1.25cqw;color:#000000;line-height:normal">Ajouter un ombre.</span></p>
+<img src="svg/d3bb2196e4.svg" alt="" aria-hidden="true" width="433" height="272" loading="lazy" decoding="async" style="position:absolute;left:2.3958cqw;top:160.7812cqw;width:22.5521cqw;height:14.1667cqw">
+<img src="svg/bfe7e93e75.svg" alt="" aria-hidden="true" width="446" height="494" loading="lazy" decoding="async" style="position:absolute;left:74.7396cqw;top:131.3021cqw;width:23.2292cqw;height:25.7292cqw">
+<p class="t" style="position:absolute;left:76.25cqw;top:152.2917cqw;width:18.125cqw;height:1.8229cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:600;font-size:1.25cqw;color:#000000;line-height:normal">Mélanger deux couleurs.</span></p>
+<img src="svg/7e2a44bcbd.svg" alt="" aria-hidden="true" width="433" height="272" loading="lazy" decoding="async" style="position:absolute;left:75.0521cqw;top:133.8542cqw;width:22.5521cqw;height:14.1667cqw">
+<img src="svg/bfe7e93e75.svg" alt="" aria-hidden="true" width="446" height="494" loading="lazy" decoding="async" style="position:absolute;left:50.5208cqw;top:131.3021cqw;width:23.2292cqw;height:25.7292cqw">
+<p class="t" style="position:absolute;left:52.0312cqw;top:152.2917cqw;width:18.125cqw;height:2.9688cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:600;font-size:1.25cqw;color:#000000;line-height:normal">Séparer ou déplacer 
+la fleur.</span></p>
+<img src="svg/5dfc1efff5.svg" alt="" aria-hidden="true" width="433" height="272" loading="lazy" decoding="async" style="position:absolute;left:50.8333cqw;top:133.8542cqw;width:22.5521cqw;height:14.1667cqw">
+<img src="svg/bfe7e93e75.svg" alt="" aria-hidden="true" width="446" height="494" loading="lazy" decoding="async" style="position:absolute;left:26.3021cqw;top:131.3021cqw;width:23.2292cqw;height:25.7292cqw">
+<p class="t" style="position:absolute;left:27.8125cqw;top:152.2917cqw;width:18.125cqw;height:2.9688cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:600;font-size:1.25cqw;color:#000000;line-height:normal">Changer la typographie du logotype.</span></p>
+<img src="svg/71f751cfd9.svg" alt="" aria-hidden="true" width="433" height="272" loading="lazy" decoding="async" style="position:absolute;left:26.6146cqw;top:133.8542cqw;width:22.5521cqw;height:14.1667cqw">
+<img src="svg/1c0c5a4d94.svg" alt="" aria-hidden="true" width="32" height="32" loading="lazy" decoding="async" style="position:absolute;left:46.8229cqw;top:132.3958cqw;width:1.6667cqw;height:1.6667cqw">
+<img src="svg/ed46fdc9d8.svg" alt="" aria-hidden="true" width="32" height="32" loading="lazy" decoding="async" style="position:absolute;left:71.0417cqw;top:132.3958cqw;width:1.6667cqw;height:1.6667cqw">
+<img src="svg/ed46fdc9d8.svg" alt="" aria-hidden="true" width="32" height="32" loading="lazy" decoding="async" style="position:absolute;left:95.2604cqw;top:132.3958cqw;width:1.6667cqw;height:1.6667cqw">
+<img src="svg/bfe7e93e75.svg" alt="" aria-hidden="true" width="446" height="494" loading="lazy" decoding="async" style="position:absolute;left:26.3021cqw;top:77.5cqw;width:23.2292cqw;height:25.7292cqw">
+<div aria-hidden="true" style="position:absolute;left:27.1875cqw;top:81.1979cqw;width:21.5104cqw;height:13.0208cqw;background:rgba(247,215,215,0.55);border:0.0521cqw solid #ff0000"></div>
+<img src="svg/b97ea655fb.svg" alt="" aria-hidden="true" width="314" height="150" loading="lazy" decoding="async" style="position:absolute;left:29.7917cqw;top:83.8021cqw;width:16.3542cqw;height:7.8125cqw">
+<img src="svg/380b100e61.svg" alt="" aria-hidden="true" width="57" height="50" loading="lazy" decoding="async" style="position:absolute;left:36.962cqw;top:81.201cqw;width:2.9688cqw;height:2.6042cqw">
+<img src="svg/380b100e61.svg" alt="" aria-hidden="true" width="57" height="50" loading="lazy" decoding="async" style="position:absolute;left:36.962cqw;top:91.6125cqw;width:2.9688cqw;height:2.6042cqw">
+<img src="svg/195689bd6e.svg" alt="" aria-hidden="true" width="50" height="57" loading="lazy" decoding="async" style="position:absolute;left:27.1875cqw;top:87.5cqw;width:2.6042cqw;height:2.9688cqw">
+<img src="svg/c68df80e21.svg" alt="" aria-hidden="true" width="49" height="57" loading="lazy" decoding="async" style="position:absolute;left:46.1458cqw;top:87.5cqw;width:2.5521cqw;height:2.9688cqw">
+<div aria-hidden="true" style="position:absolute;left:27.1875cqw;top:87.5cqw;width:2.6042cqw;height:2.9688cqw;background:rgba(217,217,217,0);border:0.0521cqw dashed #f54245"></div>
+<div aria-hidden="true" style="position:absolute;left:36.9573cqw;top:83.8089cqw;width:2.6078cqw;height:2.9708cqw;transform:matrix(0,-1,1,0,0,0);transform-origin:0 0;background:rgba(217,217,217,0);border:0.0521cqw dashed #f54245"></div>
+<div aria-hidden="true" style="position:absolute;left:36.9573cqw;top:94.1948cqw;width:2.6078cqw;height:2.9708cqw;transform:matrix(0,-1,1,0,0,0);transform-origin:0 0;background:rgba(217,217,217,0);border:0.0521cqw dashed #f54245"></div>
+<img src="svg/f6c7d99453.svg" alt="" aria-hidden="true" width="50" height="58" loading="lazy" decoding="async" style="position:absolute;left:46.0938cqw;top:87.4479cqw;width:2.6042cqw;height:3.0208cqw">
+<p class="t" style="position:absolute;left:28.2813cqw;top:88.8021cqw;width:0.4167cqw;height:0.5208cqw;white-space:pre-wrap;text-align:left;display:flex;flex-direction:column;justify-content:flex-end"><span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:1.25cqw;color:#ff0000;line-height:normal">x</span></span></p>
+<p class="t" style="position:absolute;left:38.2292cqw;top:92.6562cqw;width:0.4167cqw;height:0.5208cqw;white-space:pre-wrap;text-align:left;display:flex;flex-direction:column;justify-content:flex-end"><span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:1.25cqw;color:#ff0000;line-height:normal">x</span></span></p>
+<p class="t" style="position:absolute;left:47.2396cqw;top:88.8021cqw;width:0.3646cqw;height:0.5208cqw;white-space:pre-wrap;text-align:left;display:flex;flex-direction:column;justify-content:flex-end"><span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:1.25cqw;color:#ff0000;line-height:normal">x</span></span></p>
+<p class="t" style="position:absolute;left:38.1771cqw;top:82.2396cqw;width:0.4167cqw;height:0.5208cqw;white-space:pre-wrap;text-align:left;display:flex;flex-direction:column;justify-content:flex-end"><span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:1.25cqw;color:#ff0000;line-height:normal">x</span></span></p>
+<p class="t" style="position:absolute;left:27.8125cqw;top:98.4896cqw;width:20.8854cqw;height:2.9688cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:600;font-size:1.25cqw;color:#000000;line-height:normal">Respecter la zone de protection et les tailles minimales.</span></p>
+<img src="svg/0696bf0f0d.svg" alt="" aria-hidden="true" width="32" height="32" loading="lazy" decoding="async" style="position:absolute;left:46.7708cqw;top:78.5938cqw;width:1.6667cqw;height:1.6667cqw">
+<img src="svg/bfe7e93e75.svg" alt="" aria-hidden="true" width="446" height="494" loading="lazy" decoding="async" style="position:absolute;left:50.5208cqw;top:77.5cqw;width:23.2292cqw;height:25.7292cqw">
+<img src="svg/2bb50916de.svg" alt="" aria-hidden="true" width="433" height="272" loading="lazy" decoding="async" style="position:absolute;left:50.8333cqw;top:80.0521cqw;width:22.5521cqw;height:14.1667cqw">
+<p class="t" style="position:absolute;left:52.0312cqw;top:98.4896cqw;width:20.8854cqw;height:2.9688cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:600;font-size:1.25cqw;color:#000000;line-height:normal">Utiliser seulement les couleurs de la palette.</span></p>
+<img src="svg/95f46271e8.svg" alt="" aria-hidden="true" width="32" height="32" loading="lazy" decoding="async" style="position:absolute;left:71.0417cqw;top:78.4375cqw;width:1.6667cqw;height:1.6667cqw">
+<img src="svg/bfe7e93e75.svg" alt="" aria-hidden="true" width="446" height="494" loading="lazy" decoding="async" style="position:absolute;left:2.0833cqw;top:131.3021cqw;width:23.2292cqw;height:25.7292cqw">
+<img src="svg/75bc32a0d7.svg" alt="" aria-hidden="true" width="433" height="272" loading="lazy" decoding="async" style="position:absolute;left:2.3958cqw;top:133.8542cqw;width:22.5521cqw;height:14.1667cqw">
+<p class="t" style="position:absolute;left:3.5937cqw;top:152.2917cqw;width:20.8854cqw;height:2.9688cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:600;font-size:1.25cqw;color:#000000;line-height:normal">Étirer ou déformer le logo.</span></p>
+<img src="svg/bfe7e93e75.svg" alt="" aria-hidden="true" width="446" height="494" loading="lazy" decoding="async" style="position:absolute;left:74.7396cqw;top:77.5cqw;width:23.2292cqw;height:25.7292cqw">
+<img src="img/do-photo.jpg" alt="Savons artisanaux" width="413" height="250" loading="lazy" decoding="async" style="position:absolute;left:75.5729cqw;top:81.1979cqw;width:21.5104cqw;height:13.0208cqw;object-fit:cover">
+<img src="svg/78336d081d.svg" alt="" aria-hidden="true" width="310" height="149" loading="lazy" decoding="async" style="position:absolute;left:78.2812cqw;top:83.8542cqw;width:16.1458cqw;height:7.7604cqw">
+<p class="t" style="position:absolute;left:76.25cqw;top:98.4896cqw;width:20.8854cqw;height:2.9688cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:600;font-size:1.25cqw;color:#000000;line-height:normal">Logo crème sur les photos foncées.</span></p>
+<img src="svg/95f46271e8.svg" alt="" aria-hidden="true" width="32" height="32" loading="lazy" decoding="async" style="position:absolute;left:95.4167cqw;top:78.4375cqw;width:1.6667cqw;height:1.6667cqw">
+<p class="t" style="position:absolute;left:3.0729cqw;top:94.2188cqw;width:21.1979cqw;height:1.0938cqw;white-space:pre-wrap;text-align:center"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:400;font-size:1.0417cqw;color:#000000;line-height:normal">Flore_logo_svg</span></p>
+<img src="svg/286368c981.svg" alt="" aria-hidden="true" width="32" height="32" loading="lazy" decoding="async" style="position:absolute;left:22.6042cqw;top:78.4375cqw;width:1.6667cqw;height:1.6667cqw">
+<h2 class="t" style="position:absolute;left:6.0938cqw;top:117.2917cqw;width:42.8646cqw;height:7.5cqw;white-space:pre-wrap;text-align:left;display:flex;flex-direction:column;justify-content:center"><span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:5.0cqw;color:#000000;line-height:normal">Dont’s</span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:5.0cqw;color:#6c805f;line-height:normal">.</span></span></h2>
+<h2 class="t" style="position:absolute;left:34.375cqw;top:139.0625cqw;width:9.4792cqw;height:5.3125cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montez',cursive;font-weight:400;font-size:5.0cqw;color:#6c805f;line-height:normal">Flore</span></h2>
+<img src="svg/c4f4fe9025.svg" alt="" aria-hidden="true" width="32" height="32" loading="lazy" decoding="async" style="position:absolute;left:22.7083cqw;top:132.3958cqw;width:1.6667cqw;height:1.6667cqw">
+<img src="svg/c4f4fe9025.svg" alt="" aria-hidden="true" width="32" height="32" loading="lazy" decoding="async" style="position:absolute;left:22.7083cqw;top:159.0625cqw;width:1.6667cqw;height:1.6667cqw">
+<img src="svg/1c0c5a4d94.svg" alt="" aria-hidden="true" width="32" height="32" loading="lazy" decoding="async" style="position:absolute;left:46.8229cqw;top:159.0625cqw;width:1.6667cqw;height:1.6667cqw">
+<img src="svg/ed46fdc9d8.svg" alt="" aria-hidden="true" width="32" height="32" loading="lazy" decoding="async" style="position:absolute;left:71.0417cqw;top:159.0625cqw;width:1.6667cqw;height:1.6667cqw">
+<img src="svg/ed46fdc9d8.svg" alt="" aria-hidden="true" width="32" height="32" loading="lazy" decoding="async" style="position:absolute;left:95.2604cqw;top:159.0625cqw;width:1.6667cqw;height:1.6667cqw">
 </section>
+<section id="applications" class="s" aria-label="Applications" style="height:221.0417cqw">
+<img src="img/applications.jpg" alt="" width="1917" height="1094" loading="lazy" decoding="async" style="position:absolute;left:0.1562cqw;top:0;width:100.0cqw;height:56.9792cqw;object-fit:cover">
+<h2 class="t" style="position:absolute;left:8.2812cqw;top:21.9792cqw;width:83.75cqw;height:13.0729cqw;white-space:pre-wrap;text-align:center;display:flex;flex-direction:column;justify-content:center"><span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:5.0cqw;color:#ffffff;line-height:normal">Applications</span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:5.0cqw;color:#6c805f;line-height:normal">.</span></span></h2>
+<div aria-hidden="true" style="position:absolute;left:0.1562cqw;top:56.9792cqw;width:100.0cqw;height:56.9792cqw;background:#d9d9d9"></div>
+<div aria-hidden="true" style="position:absolute;left:0.1562cqw;top:112.7083cqw;width:100.0cqw;height:58.2292cqw;background:#d9d9d9"></div>
+<div aria-hidden="true" style="position:absolute;left:0.1562cqw;top:170.9375cqw;width:100.0cqw;height:50.1042cqw;background:#d9d9d9"></div>
+<h2 class="t" style="position:absolute;left:6.0938cqw;top:62.5521cqw;width:37.7604cqw;height:13.5937cqw;white-space:pre-wrap;text-align:left;display:flex;flex-direction:column;justify-content:center"><span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:5.0cqw;color:#000000;line-height:normal">Carte d’affaires</span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:5.0cqw;color:#6c805f;line-height:normal">.</span></span></h2>
+<h2 class="t" style="position:absolute;left:6.0417cqw;top:121.6146cqw;width:37.8125cqw;height:13.5937cqw;white-space:pre-wrap;text-align:left;display:flex;flex-direction:column;justify-content:center"><span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:5.0cqw;color:#000000;line-height:normal">Bon de commande</span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:5.0cqw;color:#6c805f;line-height:normal">.</span></span></h2>
+<h2 class="t" style="position:absolute;left:6.0938cqw;top:177.3958cqw;width:37.8125cqw;height:13.5937cqw;white-space:pre-wrap;text-align:left;display:flex;flex-direction:column;justify-content:center"><span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:5.0cqw;color:#000000;line-height:normal">Emballage 
+de savon</span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:5.0cqw;color:#6c805f;line-height:normal">.</span></span></h2>
+<div aria-hidden="true" style="position:absolute;left:49.4792cqw;top:68.0729cqw;width:39.7396cqw;height:42.2396cqw;background:#ffffff;border-radius:0.8854cqw;box-shadow:0 0 0.5208cqw 0.1562cqw rgba(0,0,0,0.25)"></div>
+<div aria-hidden="true" style="position:absolute;left:49.4792cqw;top:119.5312cqw;width:39.7396cqw;height:48.5417cqw;background:#ffffff;border-radius:0.8854cqw;box-shadow:0 0 0.5208cqw 0.1562cqw rgba(0,0,0,0.25)"></div>
+<div aria-hidden="true" style="position:absolute;left:49.4792cqw;top:178.1771cqw;width:39.7396cqw;height:37.3438cqw;background:#ffffff;border-radius:0.8854cqw;box-shadow:0 0 0.5208cqw 0.1562cqw rgba(0,0,0,0.25)"></div>
+<div aria-hidden="true" style="position:absolute;left:6.1458cqw;top:197.8646cqw;width:37.7604cqw;height:17.6562cqw;background:#ffffff;border-radius:0.8854cqw;box-shadow:0 0 0.5208cqw 0.1562cqw rgba(0,0,0,0.25)"></div>
+<div aria-hidden="true" style="position:absolute;left:6.0938cqw;top:81.0938cqw;width:37.7604cqw;height:29.2188cqw;background:#ffffff;border-radius:0.8854cqw;box-shadow:0 0 0.5208cqw 0.1562cqw rgba(0,0,0,0.25)"></div>
+<div aria-hidden="true" style="position:absolute;left:6.0938cqw;top:141.6667cqw;width:37.7604cqw;height:26.4062cqw;background:#ffffff;border-radius:0.8854cqw;box-shadow:0 0 0.5208cqw 0.1562cqw rgba(0,0,0,0.25)"></div>
+<img src="svg/c9c6a6703c.svg" alt="Carte d’affaires Flore, recto et verso" width="663" height="777" loading="lazy" decoding="async" style="position:absolute;left:52.2396cqw;top:68.9583cqw;width:34.5312cqw;height:40.4688cqw">
+<h3 class="t" style="position:absolute;left:7.7083cqw;top:82.1354cqw;width:34.4792cqw;height:27.1354cqw;white-space:pre-wrap;text-align:left;display:flex;flex-direction:column;justify-content:center"><span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:1.25cqw;color:#000000;line-height:normal">Format :</span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:1.875cqw;color:#000000;line-height:normal"> </span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:400;font-size:1.25cqw;color:#000000;line-height:normal">3,5 × 2 po (89 × 51 mm), fond perdu 0,125 po, zone de sécurité 0,125 po.
 
-<section class="section section--gris">
-  <div class="wrap two-col">
-    <div>
-      <h2 class="titre">L’anatomie du logo</h2>
-      <p>Le logo de Flore associe un pictogramme floral dessiné à la main et un logotype italique aux formes organiques.</p>
-      <p>Le pictogramme évoque une tige qui pousse et s’enracine, symbole d’un produit issu de la terre. Le logo ne doit jamais être redessiné : utilisez uniquement les fichiers officiels fournis.</p>
-      <h4 style="margin-top:28px">Couleurs</h4>
-      <div class="swatches-mini">
-        <div class="swatch-mini"><div style="background:#6C805F"></div><p>Sauge <span>#6C805F</span></p></div>
-        <div class="swatch-mini"><div style="background:#F6F0E4"></div><p>Crème <span>#F6F0E4</span></p></div>
-      </div>
-    </div>
-    <div class="logo-card"><img src="assets/svg/logo-sauge.svg" alt="Logo principal Flore en Sauge"></div>
-  </div>
+</span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:1.25cqw;color:#000000;line-height:normal">Papier : </span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:400;font-size:1.25cqw;color:#000000;line-height:normal">Non couché texturé, teinte crème, 350 g/m².
+
+</span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:1.25cqw;color:#000000;line-height:normal">Recto :</span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:400;font-size:1.25cqw;color:#000000;line-height:normal"> Logotype Sauge, 45 mm de large, aligné à gauche à 10,5 mm du bord et centré verticalement. Illustration de la fleur en Sauge à 50 %, 41 mm de haut, à droite.
+
+</span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:1.25cqw;color:#000000;line-height:normal">Verso :</span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:400;font-size:1.25cqw;color:#000000;line-height:normal"> Cadre Sauge de 3,5 mm aux coins intérieurs arrondis. Logo principal Sauge, 31 mm de large, à gauche. Filet vertical séparant le logo des coordonnées.
+
+Site web, courriel et téléphone avec pictogrammes, Montserrat Alternates, Sauge.</span></span></h3>
+<img src="img/bon-de-commande.jpg" alt="Bon de commande Flore" width="695" height="899" loading="lazy" decoding="async" style="position:absolute;left:51.25cqw;top:120.4167cqw;width:36.1979cqw;height:46.8229cqw;object-fit:cover">
+<h3 class="t" style="position:absolute;left:7.7083cqw;top:143.2292cqw;width:34.4792cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:1.25cqw;color:#000000;line-height:normal">Format :</span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:1.875cqw;color:#000000;line-height:normal"> </span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:400;font-size:1.25cqw;color:#000000;line-height:normal">Lettre, 8,5 × 11 po, marges de 0,75 po, fond perdu 0,125 po. 
+
+</span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:1.25cqw;color:#000000;line-height:normal">Cadre : </span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:400;font-size:1.25cqw;color:#000000;line-height:normal">Sauge, environ 0,2 po (5 mm), coins intérieurs arrondis, fond Crème.
+
+</span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:1.25cqw;color:#000000;line-height:normal">Logo : </span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:400;font-size:1.25cqw;color:#000000;line-height:normal">Logo principal Sauge, environ 31 mm de large, en haut à gauche.
+
+</span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:1.25cqw;color:#000000;line-height:normal">Grille :</span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:400;font-size:1.25cqw;color:#000000;line-height:normal"> 1 colonne de contenu ; tableau centré de 5 colonnes égales (Produit, Description, Quantité, Prix unitaire, Total).
+
+</span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:1.25cqw;color:#000000;line-height:normal">Élément graphique :</span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:400;font-size:1.25cqw;color:#000000;line-height:normal"> Fleur en Sauge à environ 10 % d'opacité, en bas à droite.</span></h3>
+<h3 class="t" style="position:absolute;left:7.7604cqw;top:199.5833cqw;width:34.4792cqw;white-space:pre-wrap;text-align:left"><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:1.25cqw;color:#000000;line-height:normal">Format :</span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:1.875cqw;color:#000000;line-height:normal"> </span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:400;font-size:1.25cqw;color:#000000;line-height:normal">Savon 9 x 6 x 2,5 cm. Papier à plat 19 x 15 cm.
+
+</span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:1.25cqw;color:#000000;line-height:normal">Papier : </span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:400;font-size:1.25cqw;color:#000000;line-height:normal">Non Couché recyclé, 100 g/m².
+
+</span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:1.25cqw;color:#000000;line-height:normal">Motif : </span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:400;font-size:1.25cqw;color:#000000;line-height:normal">1 couleur = parfum sur fond crème. 
+
+</span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:1.25cqw;color:#000000;line-height:normal">Bande :</span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:400;font-size:1.25cqw;color:#000000;line-height:normal"> Crème, 2,5 cm, centrée.
+
+</span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:1.25cqw;color:#000000;line-height:normal">Logo :</span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:400;font-size:1.25cqw;color:#000000;line-height:normal"> Logotype seul, 40 mm, centré sur la bande. </span></h3>
+<img src="img/emballage.jpg" alt="Savons emballés dans les couleurs de parfum" width="702" height="566" loading="lazy" decoding="async" style="position:absolute;left:51.0938cqw;top:182.1354cqw;width:36.5625cqw;height:29.4792cqw;object-fit:cover">
 </section>
-
-<section class="section section--gris">
-  <div class="wrap">
-    <h2 class="titre">Construction</h2>
-    <div class="construction">
-      <div>
-        <p><b>x = hauteur du « o »</b></p>
-        <p>Le logotype utilise une typographie italique aux formes organiques, conçue pour évoquer le geste de la main. Ses légères variations de hauteur sont voulues : <b>ne pas redresser ni réaligner les lettres.</b></p>
-      </div>
-      <div class="construction__schema" role="img" aria-label="Lignes de construction du logo">
-        <img src="assets/svg/logo-sauge.svg" alt="">
-        <div class="guide guide--bleu" style="top:13.3%"><span>Haut du pictogramme</span></div>
-        <div class="guide guide--bleu" style="top:37%"><span>Capitales</span></div>
-        <div class="guide guide--rouge" style="top:49.5%"><span>Zone d’x</span></div>
-        <div class="guide guide--rouge" style="top:76.6%"><span>Ligne de base</span></div>
-        <div class="guide guide--bleu" style="top:86.7%"><span>Bas des racines</span></div>
-      </div>
-    </div>
-  </div>
+<section id="mockups" class="s" aria-label="Mockups" style="height:189.5833cqw">
+<img src="img/mockups.jpg" alt="" width="1917" height="1094" loading="lazy" decoding="async" style="position:absolute;left:0.1562cqw;top:0;width:100.0cqw;height:56.9792cqw;object-fit:cover">
+<h2 class="t" style="position:absolute;left:8.2812cqw;top:21.9792cqw;width:83.75cqw;height:13.0729cqw;white-space:pre-wrap;text-align:center;display:flex;flex-direction:column;justify-content:center"><span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:5.0cqw;color:#ffffff;line-height:normal">Mockups</span><span style="font-family:'Montserrat Alternates',sans-serif;font-weight:700;font-size:5.0cqw;color:#6c805f;line-height:normal">.</span></span></h2>
+<img src="img/mockup-bon.jpg" alt="Mockup du bon de commande" width="940" height="1100" loading="lazy" decoding="async" style="position:absolute;left:0.1562cqw;top:131.1979cqw;width:49.8438cqw;height:58.3854cqw;object-fit:cover">
+<img src="img/mockup-carte.jpg" alt="Mockup des cartes d’affaires" width="957" height="639" loading="lazy" decoding="async" style="position:absolute;left:0.1562cqw;top:97.9167cqw;width:49.8438cqw;height:33.2812cqw;object-fit:cover">
+<img src="img/mockup-boutique.jpg" alt="Mockup de la boutique Flore" width="957" height="786" loading="lazy" decoding="async" style="position:absolute;left:0.1562cqw;top:56.9792cqw;width:49.8438cqw;height:40.9375cqw;object-fit:cover">
+<img src="img/mockup-tote.jpg" alt="Mockup du sac en tissu" width="944" height="1400" loading="lazy" decoding="async" style="position:absolute;left:50.0cqw;top:56.9792cqw;width:50.0cqw;height:74.2188cqw;object-fit:cover">
+<img src="img/mockup-produits.jpg" alt="Mockup des savons et coffrets" width="943" height="1100" loading="lazy" decoding="async" style="position:absolute;left:50.0cqw;top:131.1979cqw;width:50.1562cqw;height:58.3854cqw;object-fit:cover">
 </section>
-
-<section class="section section--gris">
-  <div class="wrap">
-    <h2 class="titre">Variantes</h2>
-    <div class="figure-dark"><img src="assets/img/variantes.jpg" alt="Logo principal, pictogramme et logotype en Sauge, crème, noir et blanc"></div>
-    <h2 class="titre" style="margin-top:80px">Variantes parfum</h2>
-    <div class="figure-dark"><img src="assets/img/variantes-parfum.jpg" alt="Logo décliné en Lavande, Rose poussiéreux, Forêt et Orange argile"></div>
-  </div>
-</section>
-
-<!-- ============ Zone de protection ============ -->
-<section class="band" id="zone" style="background-image:url('assets/img/zone-div.jpg')">
-  <h2><span class="band__num">02</span>Zone de protection &amp; tailles minimales</h2>
-</section>
-
-<section class="section section--gris">
-  <div class="wrap">
-    <div class="two-col" style="grid-template-columns:1fr 1.6fr">
-      <div>
-        <h2 class="titre">Zone de protection</h2>
-        <p><b>x = hauteur du « o »</b></p>
-        <p>Un espace libre de 1x doit entourer le logo. Aucun texte, aucune image ni aucun bord ne doit entrer dans cette zone.</p>
-      </div>
-      <div class="zone" role="img" aria-label="Zone de protection de 1x autour du logo">
-        <div class="zone__protection"></div>
-        <div class="zone__logo"><img src="assets/svg/logo-sauge.svg" alt=""></div>
-        <span class="zone__x" style="left:18.9%;top:56.5%">x</span>
-        <span class="zone__x" style="left:81.5%;top:56.5%">x</span>
-        <span class="zone__x" style="left:51.5%;top:25.2%">x</span>
-        <span class="zone__x" style="left:51.5%;top:87.4%">x</span>
-      </div>
-    </div>
-
-    <h2 class="titre" style="margin-top:96px">Taille minimale</h2>
-    <div class="tailles">
-      <figure><div class="tailles__box"><img src="assets/svg/logo-sauge.svg" alt="" style="width:150px"></div><h4>Logo principal</h4><p>Print 30 mm<br>Écran 150 px<br>Mesurer par largeur</p></figure>
-      <figure><div class="tailles__box"><img src="assets/svg/pictogramme-sauge.svg" alt="" style="height:48px;width:auto"></div><h4>Pictogramme seul</h4><p>Print 12 mm<br>Écran 48 px<br>Mesurer par hauteur</p></figure>
-      <figure><div class="tailles__box"><img class="sur-blanc" src="assets/svg/logo-noir.svg" alt="" style="width:120px"></div><h4>Monochrome</h4><p>Print 25 mm<br>Écran 120 px<br>Mesurer par largeur</p></figure>
-      <figure><div class="tailles__box"><img src="assets/svg/logotype-sauge.svg" alt="" style="width:100px"></div><h4>Logotype seul</h4><p>Print 20 mm<br>Écran 100 px<br>Mesurer par largeur</p></figure>
-      <figure><div class="tailles__box"><img class="sur-noir" src="assets/svg/logo-blanc.svg" alt="" style="width:180px"></div><h4>Renversée</h4><p>Print 35 mm<br>Écran 180 px<br>Mesurer par largeur</p></figure>
-      <figure><div class="tailles__box"><img src="assets/svg/logo-lavande.svg" alt="" style="width:150px"></div><h4>Logo parfums</h4><p>Print 30 mm<br>Écran 150 px<br>Mesurer par largeur</p></figure>
-    </div>
-  </div>
-</section>
-
-<!-- ============ Couleurs ============ -->
-<section class="band" id="couleurs" style="background-image:url('assets/img/couleurs-div.jpg')">
-  <h2><span class="band__num">03</span>Couleurs</h2>
-</section>
-
-<section class="section section--gris">
-  <div class="wrap">
-    <h2 class="titre">Palette principale « parfums »</h2>
-    <p class="lead">Chaque couleur évoque un parfum de savon.</p>
-
-    <h3 style="margin-top:48px">Couleurs de base</h3>
-    <div class="palette" style="max-width:380px">
-      <div class="swatch"><div class="swatch__color" style="background:#6C805F"></div><p class="swatch__nom">Sauge</p><p class="swatch__code">#6C805F</p></div>
-      <div class="swatch"><div class="swatch__color" style="background:#F6F0E4"></div><p class="swatch__nom">Crème</p><p class="swatch__code">#F6F0E4</p></div>
-    </div>
-
-    <h3 style="margin-top:48px">Couleurs de parfum</h3>
-    <div class="palette">
-      <div class="swatch"><div class="swatch__color" style="background:#B5707A"></div><p class="swatch__nom">Rose poussiéreux</p><p class="swatch__code">#B5707A</p></div>
-      <div class="swatch"><div class="swatch__color" style="background:#7A6A8F"></div><p class="swatch__nom">Lavande</p><p class="swatch__code">#7A6A8F</p></div>
-      <div class="swatch"><div class="swatch__color" style="background:#B5664A"></div><p class="swatch__nom">Orange argile</p><p class="swatch__code">#B5664A</p></div>
-      <div class="swatch"><div class="swatch__color" style="background:#304B3A"></div><p class="swatch__nom">Forêt</p><p class="swatch__code">#304B3A</p></div>
-    </div>
-
-    <h3 style="margin-top:48px">Fond associé à chaque parfum</h3>
-    <div class="palette">
-      <div class="swatch"><div class="swatch__color" style="background:#FBF1EE"></div><p class="swatch__nom">Crème rose</p><p class="swatch__code">#FBF1EE</p></div>
-      <div class="swatch"><div class="swatch__color" style="background:#F8F4EC"></div><p class="swatch__nom">Crème lavande</p><p class="swatch__code">#F8F4EC</p></div>
-      <div class="swatch"><div class="swatch__color" style="background:#F6F0E4"></div><p class="swatch__nom">Crème</p><p class="swatch__code">#F6F0E4</p></div>
-      <div class="swatch"><div class="swatch__color" style="background:#F6F0E4"></div><p class="swatch__nom">Crème forêt</p><p class="swatch__code">#F6F0E4</p></div>
-    </div>
-  </div>
-</section>
-
-<div class="saison-photo" style="background-image:url('assets/img/saison-printemps.jpg')"></div>
-<div class="saison-photo" style="background-image:url('assets/img/saison-ete.jpg')"></div>
-<div class="saison-photo" style="background-image:url('assets/img/saison-automne.jpg')"></div>
-<div class="saison-photo" style="background-image:url('assets/img/saison-hiver.jpg')"></div>
-
-<section class="section section--gris">
-  <div class="wrap">
-    <h2 class="titre">Palette saisonnière</h2>
-    <p class="lead">Réservée aux éditions saisonnières.</p>
-    <div class="saisons" style="margin-top:40px">
-      <div><h3>Printemps</h3><div class="palette">
-        <div class="swatch"><div class="swatch__color" style="background:#D8B0B1"></div><p class="swatch__nom">Rose pétale</p><p class="swatch__code">#D8B0B1</p></div>
-        <div class="swatch"><div class="swatch__color" style="background:#B5A1BE"></div><p class="swatch__nom">Lilas</p><p class="swatch__code">#B5A1BE</p></div>
-        <div class="swatch"><div class="swatch__color" style="background:#46533E"></div><p class="swatch__nom">Olive</p><p class="swatch__code">#46533E</p></div>
-      </div></div>
-      <div><h3>Été</h3><div class="palette">
-        <div class="swatch"><div class="swatch__color" style="background:#78948A"></div><p class="swatch__nom">Eucalyptus</p><p class="swatch__code">#78948A</p></div>
-        <div class="swatch"><div class="swatch__color" style="background:#E2B18C"></div><p class="swatch__nom">Abricot</p><p class="swatch__code">#E2B18C</p></div>
-        <div class="swatch"><div class="swatch__color" style="background:#E9D697"></div><p class="swatch__nom">Citron</p><p class="swatch__code">#E9D697</p></div>
-      </div></div>
-      <div><h3>Automne</h3><div class="palette">
-        <div class="swatch"><div class="swatch__color" style="background:#AD7157"></div><p class="swatch__nom">Terracotta</p><p class="swatch__code">#AD7157</p></div>
-        <div class="swatch"><div class="swatch__color" style="background:#BD974E"></div><p class="swatch__nom">Ocre doux</p><p class="swatch__code">#BD974E</p></div>
-        <div class="swatch"><div class="swatch__color" style="background:#514237"></div><p class="swatch__nom">Cacao</p><p class="swatch__code">#514237</p></div>
-      </div></div>
-      <div><h3>Hiver</h3><div class="palette">
-        <div class="swatch"><div class="swatch__color" style="background:#796474"></div><p class="swatch__nom">Prune</p><p class="swatch__code">#796474</p></div>
-        <div class="swatch"><div class="swatch__color" style="background:#B6C6CA"></div><p class="swatch__nom">Bleu brume</p><p class="swatch__code">#B6C6CA</p></div>
-        <div class="swatch"><div class="swatch__color" style="background:#3D4340"></div><p class="swatch__nom">Charbon</p><p class="swatch__code">#3D4340</p></div>
-      </div></div>
-    </div>
-  </div>
-</section>
-
-<section class="section">
-  <div class="wrap">
-    <h2 class="titre">Utilisation des couleurs</h2>
-    <p class="lead">Choisir la couleur selon son rôle, pour que tout reste lisible.</p>
-    <div class="palette" style="margin-top:40px">
-      <div class="swatch"><div class="swatch__color" style="background:#6C805F"></div><p class="swatch__nom">Sauge</p><p class="swatch__code">#6C805F</p><p class="swatch__usage"><b>Usage permis :</b> titres, logo, motifs</p></div>
-      <div class="swatch"><div class="swatch__color" style="background:#B5664A"></div><p class="swatch__nom">Orange argile</p><p class="swatch__code">#B5664A</p><p class="swatch__usage"><b>Usage permis :</b> titres, logo, motifs</p></div>
-      <div class="swatch"><div class="swatch__color" style="background:#B5707A"></div><p class="swatch__nom">Rose poussiéreux</p><p class="swatch__code">#B5707A</p><p class="swatch__usage"><b>Usage permis :</b> titres, logo, motifs, éléments décoratifs, grand texte seulement</p></div>
-      <div class="swatch"><div class="swatch__color" style="background:#7A6A8F"></div><p class="swatch__nom">Lavande</p><p class="swatch__code">#7A6A8F</p><p class="swatch__usage"><b>Usage permis :</b> titres, logo, motifs, éléments décoratifs, grand texte seulement</p></div>
-      <div class="swatch"><div class="swatch__color" style="background:#304B3A"></div><p class="swatch__nom">Forêt</p><p class="swatch__code">#304B3A</p><p class="swatch__usage"><b>Usage permis :</b> titres, logo, motifs, texte courant</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ Typographie ============ -->
-<section class="band" id="typographie" style="background-image:url('assets/img/typo-div.jpg')">
-  <h2><span class="band__num">04</span>Typographies</h2>
-</section>
-
-<section class="typo-split">
-  <div>
-    <h2 class="titre">Notre typographie</h2>
-    <p><b>Organic Grain :</b> ses formes arrondies et irrégulières rappellent le fait main et la texture du savon.</p>
-    <p>Utilisée pour le logo (Italic) et les titres (Regular).</p>
-  </div>
-  <img src="assets/img/typo-organic.jpg" alt="Organic Grain">
-</section>
-<section class="typo-split">
-  <img src="assets/img/typo-montserrat.jpg" alt="Montserrat Alternates">
-  <div>
-    <p><b>Montserrat Alternates :</b> une sans-serif géométrique et lisible, dont les alternates apportent une touche unique. Elle équilibre le caractère organique d’Organic Grain.</p>
-  </div>
-</section>
-
-<section class="section section--gris">
-  <div class="wrap two-col">
-    <h2 class="titre">Aperçu de la typographie de Flore</h2>
-    <div class="hierarchie">
-      <div><h3>Logo</h3><small>Organic Grain Italic</small></div>
-      <div><h3>Header</h3><small>Organic Grain Regular</small></div>
-      <div><h3 style="font-weight:600">Sub-header</h3><small>Montserrat Alternates SemiBold</small></div>
-      <div><p style="font-size:20px">Texte</p><small>Montserrat Alternates Regular</small></div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ Éléments graphiques ============ -->
-<section class="band" id="elements" style="background-image:url('assets/img/elements-div.jpg')">
-  <h2><span class="band__num">05</span>Éléments graphiques</h2>
-</section>
-
-<section class="section--gris" style="padding-bottom:clamp(64px,9vw,120px)">
-  <img class="motif" src="assets/img/motif.jpg" alt="Motif de boutons floraux en Rose poussiéreux sur fond crème">
-  <div class="wrap" style="margin-top:56px">
-    <h2 class="titre">Motifs</h2>
-    <div class="two-col" style="align-items:start">
-      <p>Le motif de Flore est composé du bouton floral du pictogramme, répété en diagonale. Il habille l’emballage et identifie le parfum grâce à sa couleur. Le motif s’utilise toujours en une seule couleur sur fond crème.</p>
-      <div>
-        <h3>Règles d’utilisation du motif</h3>
-        <ul class="regles">
-          <li>Utiliser une seule couleur par parfum.</li>
-          <li>Toujours placer le motif sur un fond crème.</li>
-          <li>Ne jamais placer le motif derrière le texte courant.</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ Photographie ============ -->
-<section class="band" id="photographie" style="background-image:url('assets/img/photo-div.jpg')">
-  <h2><span class="band__num">06</span>Photographie</h2>
-</section>
-
-<section class="section section--gris">
-  <div class="wrap two-col" style="align-items:start">
-    <div>
-      <h2 class="titre">Photographie</h2>
-      <p class="lead">La photographie de Flore est douce, naturelle et sensorielle : lumière du jour, matières brutes et gestes simples.</p>
-      <h3 style="margin-top:32px">4 types d’images</h3>
-      <p>Produits, Ingrédients, Gestes, Ambiances.</p>
-    </div>
-    <div class="photo-grid">
-      <figure class="photo-card"><img src="assets/img/photo-produit.jpg" alt="Savons emballés Flore"><div><h4>Produit</h4><p>Savons, emballages</p></div></figure>
-      <figure class="photo-card"><img src="assets/img/photo-ingredients.jpg" alt="Agrumes et cannelle séchés"><div><h4>Ingrédients</h4><p>Plantes séchées, pétales, fruits séchés</p></div></figure>
-      <figure class="photo-card"><img src="assets/img/photo-gestes.jpg" alt="Mains savonneuses"><div><h4>Gestes</h4><p>Mains, lavages, corps</p></div></figure>
-      <figure class="photo-card"><img src="assets/img/photo-ambiances.jpg" alt="Salle de bain lumineuse"><div><h4>Ambiances</h4><p>Salles de bains, lin, lumières</p></div></figure>
-    </div>
-  </div>
-</section>
-
-<section class="section section--gris" style="padding-top:0">
-  <div class="wrap two-col" style="align-items:start">
-    <div>
-      <h2 class="titre">Règles photo</h2>
-      <div class="regles-photo">
-        <div><h3>Lumière</h3><p>Lumière du jour seulement, ombres douces, pas de flash.</p></div>
-        <div><h3>Couleurs</h3><p>Tons chauds et doux, en accord avec la palette.</p></div>
-        <div><h3>Fonds</h3><p>Lin, bois, pierre, kraft. Jamais de plastique.</p></div>
-        <div><h3>Cadrage</h3><p>Gros plans, arrière-plan flou, 1/3 de l’image laissé libre.</p></div>
-        <div><h3>Qualité</h3><p>300 dpi pour l’imprimé, 2000 px de large pour le web.</p></div>
-        <div><h3>Retouche</h3><p>Légère : chaleur et contraste. Pas de filtre.</p></div>
-      </div>
-    </div>
-    <div style="display:grid;gap:20px">
-      <div class="card">
-        <h3>Formats</h3>
-        <div class="formats">
-          <figure><div style="width:120px;height:120px"></div>1 : 1<br><small>Instagram</small></figure>
-          <figure><div style="width:110px;height:138px"></div>4 : 5<br><small>Publication</small></figure>
-          <figure><div style="width:150px;height:85px"></div>16 : 9<br><small>Bannière web</small></figure>
-        </div>
-      </div>
-      <div class="card">
-        <h3>Logo sur photo</h3>
-        <img src="assets/img/logo-sur-photo.jpg" alt="Logo crème sur une photo d’atelier" style="border-radius:8px;margin:12px 0">
-        <p>Version crème, sur une zone calme. Voile noir de 20 % à 30 %.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ Do's & dont's ============ -->
-<section class="band" id="dos" style="background-image:url('assets/img/dos-div.jpg')">
-  <h2><span class="band__num">07</span>Do’s &amp; dont’s</h2>
-</section>
-
-<section class="section section--gris">
-  <div class="wrap">
-    <h2 class="titre">Do’s</h2>
-    <div class="dos dos--oui">
-      <figure><img src="assets/img/do-fichiers.jpg" alt="Utiliser les fichiers officiels"></figure>
-      <figure><img src="assets/img/do-zone.jpg" alt="Respecter la zone de protection et les tailles minimales"></figure>
-      <figure><img src="assets/img/do-palette.jpg" alt="Utiliser seulement les couleurs de la palette"></figure>
-      <figure><img src="assets/img/do-photo.jpg" alt="Logo crème sur les photos foncées"></figure>
-    </div>
-    <h2 class="titre" style="margin-top:80px">Dont’s</h2>
-    <div class="dos dos--non">
-      <figure><img src="assets/img/dont-etirer.jpg" alt="Étirer ou déformer le logo"></figure>
-      <figure><img src="assets/img/dont-typo.jpg" alt="Changer la typographie du logotype"></figure>
-      <figure><img src="assets/img/dont-separer.jpg" alt="Séparer ou déplacer la fleur"></figure>
-      <figure><img src="assets/img/dont-couleurs.jpg" alt="Mélanger deux couleurs"></figure>
-      <figure><img src="assets/img/dont-ombre.jpg" alt="Ajouter une ombre"></figure>
-      <figure><img src="assets/img/dont-degrade.jpg" alt="Ajouter un dégradé"></figure>
-      <figure><img src="assets/img/dont-taille.jpg" alt="Rétrécir ou agrandir la fleur"></figure>
-      <figure><img src="assets/img/dont-pivoter.jpg" alt="Faire pivoter le logo"></figure>
-    </div>
-  </div>
-</section>
-
-<!-- ============ Applications ============ -->
-<section class="band" id="applications" style="background-image:url('assets/img/applications-div.jpg')">
-  <h2><span class="band__num">08</span>Applications</h2>
-</section>
-
-<section class="section section--gris">
-  <div class="wrap">
-    <article class="app">
-      <div>
-        <h2 class="titre">Carte d’affaires</h2>
-        <div class="fiche"><dl>
-          <div><dt>Format</dt><dd>3,5 × 2 po (89 × 51 mm), fond perdu 0,125 po, zone de sécurité 0,125 po.</dd></div>
-          <div><dt>Papier</dt><dd>Non couché texturé, teinte crème, 350 g/m².</dd></div>
-          <div><dt>Recto</dt><dd>Logotype Sauge, 45 mm de large, aligné à gauche à 10,5 mm du bord et centré verticalement. Illustration de la fleur en Sauge à 50 %, 41 mm de haut, à droite.</dd></div>
-          <div><dt>Verso</dt><dd>Cadre Sauge de 3,5 mm aux coins intérieurs arrondis. Logo principal Sauge, 31 mm de large, à gauche. Filet vertical séparant le logo des coordonnées.</dd></div>
-          <div><dt>Coordonnées</dt><dd>Site web, courriel et téléphone avec pictogrammes, Montserrat Alternates, Sauge.</dd></div>
-        </dl></div>
-      </div>
-      <div class="app__visuel">
-        <img src="assets/img/carte-recto.jpg" alt="Recto de la carte d’affaires">
-        <img src="assets/img/carte-verso.jpg" alt="Verso de la carte d’affaires">
-      </div>
-    </article>
-
-    <article class="app">
-      <div>
-        <h2 class="titre">Bon de commande</h2>
-        <div class="fiche"><dl>
-          <div><dt>Format</dt><dd>Lettre, 8,5 × 11 po, marges de 0,75 po, fond perdu 0,125 po.</dd></div>
-          <div><dt>Cadre</dt><dd>Sauge, environ 0,2 po (5 mm), coins intérieurs arrondis, fond Crème.</dd></div>
-          <div><dt>Logo</dt><dd>Logo principal Sauge, environ 31 mm de large, en haut à gauche.</dd></div>
-          <div><dt>Grille</dt><dd>1 colonne de contenu ; tableau centré de 5 colonnes égales (Produit, Description, Quantité, Prix unitaire, Total).</dd></div>
-          <div><dt>Élément graphique</dt><dd>Fleur en Sauge à environ 10 % d’opacité, en bas à droite.</dd></div>
-        </dl></div>
-      </div>
-      <div class="app__visuel"><img src="assets/img/bon-de-commande.jpg" alt="Bon de commande Flore"></div>
-    </article>
-
-    <article class="app">
-      <div>
-        <h2 class="titre">Emballage de savon</h2>
-        <div class="fiche"><dl>
-          <div><dt>Format</dt><dd>Savon 9 × 6 × 2,5 cm. Papier à plat 19 × 15 cm.</dd></div>
-          <div><dt>Papier</dt><dd>Non couché recyclé, 100 g/m².</dd></div>
-          <div><dt>Motif</dt><dd>1 couleur = parfum, sur fond crème.</dd></div>
-          <div><dt>Bande</dt><dd>Crème, 2,5 cm, centrée.</dd></div>
-          <div><dt>Logo</dt><dd>Logotype seul, 40 mm, centré sur la bande.</dd></div>
-        </dl></div>
-      </div>
-      <div class="app__visuel"><img src="assets/img/emballage.jpg" alt="Savons emballés dans les cinq couleurs de parfum"></div>
-    </article>
-  </div>
-</section>
-
-<!-- ============ Mockups ============ -->
-<section class="band" id="mockups" style="background-image:url('assets/img/mockups-div.jpg')">
-  <h2><span class="band__num">09</span>Mockups</h2>
-</section>
-
-<section class="mockups">
-  <img src="assets/img/mock-boutique.jpg" alt="Devanture de la boutique Flore">
-  <img class="tall" src="assets/img/mock-tote.jpg" alt="Sac en tissu Flore">
-  <img src="assets/img/mock-carte.jpg" alt="Cartes d’affaires Flore">
-  <img src="assets/img/mock-bon.jpg" alt="Bon de commande Flore imprimé">
-  <img src="assets/img/mock-produits.jpg" alt="Gamme de savons et coffrets Flore">
-</section>
-
-<footer>
-  <img src="assets/svg/logo-creme.svg" alt="Flore">
-  <p>Cahier des normes graphiques · Flore, savonnerie artisanale · Vancouver</p>
-  <p>Émilie Lagacé-Miller</p>
-</footer>
-
+  </main>
 </body>
 </html>

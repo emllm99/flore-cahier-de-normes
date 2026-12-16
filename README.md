@@ -1,10 +1,10 @@
 # Flore — Cahier des normes graphiques
 
-Site statique (HTML + CSS) du cahier de normes de Flore, savonnerie artisanale de Vancouver.
+Site statique, reproduction fidèle du cadre « Cahier de normes » du fichier Figma.
 
-- `index.html` : toutes les sections du cahier
-- `style.css` : mise en page et couleurs de la marque
-- `assets/svg/` : logos officiels (vectoriels)
-- `assets/img/` : photos, visuels et mockups exportés de Figma
+- `index.html` : page unique, une `<section>` par chapitre du cahier
+- `img/` : photos et mockups exportés de Figma
+- `svg/` : logos et éléments vectoriels exportés de Figma
+- `fonts/` : Montserrat Alternates et Montez (auto-hébergées, licence SIL OFL)
 
-Déploiement : importer ce dépôt dans Vercel, préréglage « Other », aucune commande de build.
+Chaque pixel Figma vaut `100cqw / 1920` : la page reproduit le cadre de 1920 px et s'adapte proportionnellement à la largeur de la fenêtre.
